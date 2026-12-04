@@ -29,10 +29,11 @@ function bxc_import_file( $rel, $title = '' ) {
 	if ( $existing ) {
 		return $existing;
 	}
-	$src = BXC_DIR . 'defaults/' . ltrim( $rel, '/' );
-	if ( ! is_readable( $src ) ) {
-		return 0;
+	$m = bxc_media( $rel );
+	if ( ! $m ) {
+		return 0; // Paquete de medios no instalado: se importa luego con "Restaurar contenido faltante".
 	}
+	$src = $m['path'];
 	require_once ABSPATH . 'wp-admin/includes/file.php';
 	require_once ABSPATH . 'wp-admin/includes/image.php';
 	require_once ABSPATH . 'wp-admin/includes/media.php';
@@ -111,8 +112,11 @@ function bxc_seed_all() {
 
 	// PDF → biblioteca de medios.
 	$pdf = array();
-	foreach ( glob( BXC_DIR . 'defaults/pdf/*.pdf' ) as $f ) {
-		$pdf[ basename( $f ) ] = bxc_import_file( 'pdf/' . basename( $f ) );
+	$pdf_dirs = array_merge( array( BXC_DIR . 'defaults/pdf' ), glob( WP_PLUGIN_DIR . '/boxex-medios-pdf/defaults/pdf' ) ?: array() );
+	foreach ( $pdf_dirs as $dir ) {
+		foreach ( glob( $dir . '/*.pdf' ) ?: array() as $f ) {
+			$pdf[ basename( $f ) ] = bxc_import_file( 'pdf/' . basename( $f ) );
+		}
 	}
 
 	bxc_seed_pages();

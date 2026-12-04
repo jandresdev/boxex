@@ -17,6 +17,33 @@ function bx_defaults( $section = null ) {
 	return null === $section ? $data : ( $data[ $section ] ?? array() );
 }
 
+/**
+ * Ubica un archivo de contenido inicial (img/, pdf/, video/). Puede estar en el propio
+ * plugin o en los paquetes opcionales boxex-medios-img, boxex-medios-pdf y boxex-medios-video
+ * (separados para que cada zip sea liviano y suba sin problema en hostings con límites bajos).
+ *
+ * @return array{path:string,url:string}|null
+ */
+function bxc_media( $rel ) {
+	$rel   = ltrim( $rel, '/' );
+	$roots = array( BXC_DIR . 'defaults/' => BXC_URL . 'defaults/' );
+	foreach ( array( 'img', 'pdf', 'video' ) as $k ) {
+		$roots[ WP_PLUGIN_DIR . "/boxex-medios-$k/defaults/" ] = plugins_url( "boxex-medios-$k/defaults/" );
+	}
+	foreach ( $roots as $dir => $url ) {
+		if ( is_readable( $dir . $rel ) ) {
+			return array( 'path' => $dir . $rel, 'url' => $url . $rel );
+		}
+	}
+	return null;
+}
+
+/** URL de un archivo de contenido inicial; vacía si el paquete de medios no está instalado. */
+function bxc_media_url( $rel ) {
+	$m = bxc_media( $rel );
+	return $m ? $m['url'] : '';
+}
+
 /** Ajuste del panel "Boxex → Ajustes del sitio". */
 function bx_opt( $key, $default = '' ) {
 	static $all = null;
@@ -59,7 +86,7 @@ function bx_image_url( $id, $size = 'full', $fallback = '' ) {
 			return $url;
 		}
 	}
-	return $fallback ? BXC_URL . 'defaults/img/' . ltrim( $fallback, '/' ) : '';
+	return $fallback ? bxc_media_url( 'img/' . ltrim( $fallback, '/' ) ) : '';
 }
 
 /** <img> responsivo (srcset) de un adjunto; vacío si no existe. */

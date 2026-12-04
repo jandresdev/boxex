@@ -26,7 +26,7 @@ $slides = array_values(
 
 $video   = (string) wp_get_attachment_url( (int) bx_opt( 'home_video' ) );
 if ( ! $video ) {
-	$video = BXC_URL . 'defaults/video/hero-video.mp4';
+	$video = bxc_media_url( 'video/hero-video.mp4' );
 }
 $poster  = bx_brand_image_url( 'home_poster' );
 $stats   = bx_lines( bx_text( 'home_stats' ), 2 );

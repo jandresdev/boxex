@@ -1,15 +1,21 @@
 # Boxex en WordPress — Guía de instalación y edición
 
 ## 1. Requisitos
-- WordPress 6.5 o superior, PHP 7.4 o superior (recomendado 8.1+), HTTPS activo.
-- Dos paquetes: `boxex-core-<versión>.zip` (plugin: contenido y panel) y `boxex-theme-<versión>.zip` (tema: diseño).
+- WordPress 6.5 o superior, PHP 8.0 o superior, HTTPS activo.
+- Paquetes (versión 1.0.0), todos por j-developer.com:
+  - `boxex-medios-img`, `boxex-medios-pdf`, `boxex-medios-video`: imágenes, PDF legales y video iniciales (separados para que cada subida sea liviana).
+  - `boxex-core`: plugin con el contenido y el panel (49 KB).
+  - `boxex-theme`: el tema (1,5 MB).
 
 ## 2. Instalación (orden obligatorio)
-1. **Plugins → Añadir nuevo → Subir plugin** → `boxex-core-<versión>.zip` → Activar.
-2. **Apariencia → Temas → Añadir nuevo → Subir tema** → `boxex-theme-<versión>.zip` → Activar.
-3. Al activar el plugin se cargan automáticamente imágenes, PDF y video, se crean las páginas, servicios, destinos, oficinas, documentos legales y los menús (Principal, Superior y Pie). El proceso es idempotente: no duplica contenido si se repite.
-4. **Ajustes → Enlaces permanentes** → elegir "Nombre de la entrada" y guardar (una sola vez).
-5. **Ajustes → Lectura** → "Una página estática": página de inicio = *Inicio*.
+1. **Plugins → Añadir nuevo → Subir plugin**: subir los tres `boxex-medios-*` (no hace falta activarlos; se pueden activar sin efecto).
+2. Subir y **activar** `boxex-core-<versión>.zip`.
+3. **Apariencia → Temas → Añadir nuevo → Subir tema** → `boxex-theme-<versión>.zip` → Activar.
+4. Al activar el plugin se importan los medios y se crean páginas, servicios, destinos, oficinas, documentos legales y menús. Es idempotente. Si instalaste los medios después, usa Boxex → Ajustes → "Restaurar contenido faltante".
+5. **Ajustes → Enlaces permanentes** → "Nombre de la entrada" y guardar.
+6. **Ajustes → Lectura** → "Una página estática": inicio = *Inicio*.
+
+Si una subida da "El enlace que has seguido ha caducado", el hosting limita el tamaño: sube el archivo por el Administrador de archivos a `wp-content/plugins/` y extrae, o aumenta `upload_max_filesize` y `post_max_size`.
 
 ## 3. Dónde se edita cada cosa
 Menú lateral **Boxex**:

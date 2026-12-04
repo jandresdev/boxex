@@ -129,6 +129,6 @@ function bx_hero_data( $post_id ) {
 		'a2'     => array( $g( 'hero_cta2_label', $d['a2'][0] ?? '' ), $g( 'hero_cta2_url', $d['a2'][1] ?? '' ) ),
 		'hl'     => $hl,
 		'flush'  => (bool) ( $d['flush'] ?? 0 ),
-		'img_default' => isset( $d['img'] ) ? BXC_URL . 'defaults/img/' . $d['img'] : '',
+		'img_default' => isset( $d['img'] ) ? bxc_media_url( 'img/' . $d['img'] ) : '',
 	);
 }
