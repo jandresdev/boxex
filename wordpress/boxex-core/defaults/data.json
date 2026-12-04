@@ -1,0 +1,1805 @@
+{
+ "home": {
+  "services": [
+   {
+    "slug": "envios-internacionales",
+    "name": "Envíos internacionales",
+    "tag": "Para eso que quieres hacer llegar.",
+    "description": "Envía paquetes, cajas y mercancías desde Estados Unidos a los destinos de Boxex. Elige la modalidad disponible para tu país con asesoría del equipo.",
+    "icon": "Package"
+   },
+   {
+    "slug": "recogida-en-casa",
+    "href": "/recogida-en-casa",
+    "name": "Recogida en casa",
+    "tag": "El viaje empieza en tu puerta.",
+    "description": "Solicita la recogida de tus paquetes en tu casa o ubicación. El equipo confirma la disponibilidad, los detalles del paquete y las condiciones antes de coordinarla.",
+    "icon": "Home"
+   },
+   {
+    "slug": "casillero-virtual",
+    "href": "/mi-casillero",
+    "name": "Casillero virtual",
+    "tag": "Tus compras en USA, más cerca.",
+    "description": "Recibe tus compras online en la dirección de Boxex en Estados Unidos y coordina su envío. Crea tu cuenta para obtener tu identificación de casillero.",
+    "icon": "ShoppingBag"
+   },
+   {
+    "slug": "next-day-second-day",
+    "name": "Next Day / Second Day",
+    "tag": "Cuando el tiempo cuenta.",
+    "description": "Entrega express en Colombia: 24 horas a Bogotá y 48 horas a las ciudades principales, en un rango total de 24 a 72 horas. Elige Next Day o Second Day según tu urgencia; el equipo confirma la cobertura y el costo.",
+    "icon": "Timer"
+   },
+   {
+    "slug": "exportaciones",
+    "name": "Exportaciones",
+    "tag": "Tu negocio puede llegar más lejos.",
+    "description": "Recibe acompañamiento del equipo de comercio exterior para enviar mercancías desde Colombia hacia destinos internacionales.",
+    "icon": "Globe"
+   },
+   {
+    "slug": "importaciones",
+    "name": "Importaciones",
+    "tag": "Lo que tu negocio necesita, más cerca.",
+    "description": "Trae mercancía desde Estados Unidos hasta tu negocio con el acompañamiento del equipo de comercio exterior: documentos, valores declarados, impuestos y condiciones del destino confirmados antes de despachar.",
+    "icon": "PackageOpen"
+   }
+  ],
+  "journeySteps": [
+   {
+    "title": "Elige a dónde llegará",
+    "text": "Consulta las modalidades disponibles para tu país y cuéntanos qué quieres enviar."
+   },
+   {
+    "title": "Prepara tu paquete",
+    "text": "Confirma la cotización, el contenido y las condiciones. Solicita recogida o visita una oficina."
+   },
+   {
+    "title": "Déjalo en nuestras manos",
+    "text": "El equipo te acompaña en el proceso de recepción y despacho de tu envío."
+   },
+   {
+    "title": "Sigue su recorrido",
+    "text": "Consulta el estado con tu guía Boxex y encuentra ayuda cuando la necesites."
+   }
+  ],
+  "countries": {
+   "Colombia": [
+    "Aéreo",
+    "Marítimo",
+    "Marítimo express"
+   ],
+   "Venezuela": [
+    "Aéreo",
+    "Marítimo"
+   ],
+   "Ecuador": [
+    "Aéreo"
+   ],
+   "Perú": [
+    "Aéreo"
+   ],
+   "México": [
+    "Terrestre"
+   ],
+   "Guatemala": [
+    "Aéreo",
+    "Marítimo",
+    "Marítimo express"
+   ],
+   "El Salvador": [
+    "Aéreo",
+    "Marítimo"
+   ],
+   "Nicaragua": [
+    "Aéreo",
+    "Marítimo"
+   ],
+   "Honduras": [
+    "Aéreo",
+    "Marítimo"
+   ],
+   "República Dominicana": [
+    "Aéreo",
+    "Marítimo"
+   ],
+   "Haití": [
+    "Marítimo"
+   ]
+  },
+  "homeFaqs": [
+   {
+    "q": "¿A qué países puedo enviar desde Estados Unidos?",
+    "a": "Boxex atiende Colombia, Venezuela, Ecuador, Perú, México, Guatemala, El Salvador, Nicaragua, Honduras, República Dominicana y Haití. Las modalidades cambian según el país. Consulta Destinos para elegir tu ruta."
+   },
+   {
+    "q": "¿Cómo conozco el costo de mi envío?",
+    "a": "Prepara el país y ciudad de destino, contenido, peso y medidas de tu paquete. Solicita una cotización al equipo de Boxex para confirmar flete, cargos, cobertura y condiciones antes de enviar."
+   },
+   {
+    "q": "¿Qué es un casillero virtual?",
+    "a": "Es una dirección en Estados Unidos para recibir tus compras online. Boxex identifica los paquetes con tu IDBOX y te acompaña en el proceso de despacho. El registro del casillero se ofrece sin costo; el transporte se cotiza por separado."
+   },
+   {
+    "q": "¿Cómo rastreo un paquete?",
+    "a": "Usa el número de guía que recibiste de Boxex. La opción Rastrea tu envío te lleva al sistema oficial de seguimiento. El tracking de la tienda en Estados Unidos puede ser distinto de tu guía Boxex."
+   }
+  ],
+  "quickActions": [
+   {
+    "href": "/rastreo",
+    "icon": "Search",
+    "title": "¿Dónde está mi envío?",
+    "subtitle": "Rastrea con tu número de guía"
+   },
+   {
+    "href": "/cotizar?servicio=recogida-en-casa",
+    "icon": "Home",
+    "title": "Recógelo en mi casa",
+    "subtitle": "Consulta disponibilidad de recogida"
+   },
+   {
+    "href": "/oficinas",
+    "icon": "MapPin",
+    "title": "Encuentra tu oficina",
+    "subtitle": "Direcciones y atención cercana"
+   }
+  ],
+  "footerLinks": {
+   "envio": [
+    {
+     "href": "/servicios",
+     "label": "Servicios"
+    },
+    {
+     "href": "/destinos",
+     "label": "Destinos y modalidades"
+    },
+    {
+     "href": "/rastreo",
+     "label": "Rastrear envío"
+    },
+    {
+     "href": "/pagos",
+     "label": "Pagar una orden"
+    }
+   ],
+   "cerca": [
+    {
+     "href": "/oficinas",
+     "label": "Encuentra una oficina"
+    },
+    {
+     "href": "/ayuda#contacto",
+     "label": "Contacto"
+    },
+    {
+     "href": "/ayuda",
+     "label": "Preguntas frecuentes"
+    },
+    {
+     "href": "/guias",
+     "label": "Guías para enviar"
+    },
+    {
+     "href": "/aliados",
+     "label": "Sé nuestro aliado"
+    }
+   ],
+   "boxex": [
+    {
+     "href": "/nosotros",
+     "label": "Sobre nosotros"
+    },
+    {
+     "href": "/legal",
+     "label": "Aspectos legales"
+    },
+    {
+     "href": "/condiciones",
+     "label": "Condiciones y restricciones"
+    },
+    {
+     "href": "/pqr",
+     "label": "PQRs"
+    },
+    {
+     "href": "/encuesta",
+     "label": "Encuesta de satisfacción"
+    },
+    {
+     "href": "https://controlboxexpress.com/app/login",
+     "label": "Acceso agentes ↗",
+     "external": true
+    },
+    {
+     "href": "https://www.instagram.com/boxexusa/",
+     "label": "Instagram ↗",
+     "external": true
+    }
+   ]
+  },
+  "WHATSAPP_NUMBER": "573176410982",
+  "WHATSAPP_URL": "https://wa.me/573176410982",
+  "CASILLERO_REGISTER_URL": "https://clientes.boxexpress.com/register",
+  "CASILLERO_LOGIN_URL": "https://clientes.boxexpress.com/app/",
+  "CASILLERO_WHATSAPP_URL": "https://wa.me/573186609888?text=Hola%20Boxex%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20casillero%20virtual",
+  "casilleroRates": {
+   "libraALibra": [
+    {
+     "weight": "1 lb",
+     "price": "USD 13.54"
+    },
+    {
+     "weight": "2 lb",
+     "price": "USD 14.99"
+    },
+    {
+     "weight": "3 lb",
+     "price": "USD 17.62"
+    },
+    {
+     "weight": "4 lb",
+     "price": "USD 19.16"
+    }
+   ],
+   "webBox": {
+    "weight": "5 libras",
+    "price": "USD 22.79"
+   },
+   "regular": {
+    "pricePerLb": "USD 1.15",
+    "minimum": "Cobro mínimo de 10 lb"
+   }
+  },
+  "casilleroFaqs": [
+   {
+    "q": "¿Abrir el casillero tiene costo?",
+    "a": "No. El registro de tu casillero virtual Boxex es gratuito."
+   },
+   {
+    "q": "¿Qué es el IDBOX?",
+    "a": "Es tu número personal de identificación en Boxex. Debes incluirlo en la dirección para asociar cada paquete con tu cuenta."
+   },
+   {
+    "q": "¿Puedo comprar en cualquier tienda?",
+    "a": "Puedes comprar en miles de tiendas de Estados Unidos, siempre que el producto cumpla las condiciones de transporte e importación."
+   },
+   {
+    "q": "¿Puedo consolidar varios paquetes?",
+    "a": "Sí. Boxex puede agrupar varias compras en un solo envío según las características de los productos."
+   },
+   {
+    "q": "¿Cómo sé que mi paquete llegó a Miami?",
+    "a": "Recibirás una notificación cuando el paquete sea identificado y procesado en nuestra bodega."
+   }
+  ],
+  "casilleroBenefits": [
+   {
+    "title": "Dirección exclusiva en Estados Unidos",
+    "text": "Tu casillero es gratuito y cuenta con un IDBOX único para identificar cada compra."
+   },
+   {
+    "title": "Consolidación y reempaque",
+    "text": "Agrupamos varias compras en un solo despacho para ayudarte a optimizar el envío."
+   },
+   {
+    "title": "Seguimiento y notificaciones",
+    "text": "Conoce el estado de tus paquetes desde que llegan a bodega hasta la entrega."
+   },
+   {
+    "title": "Acompañamiento real",
+    "text": "Nuestro equipo te orienta antes, durante y después de tu compra."
+   }
+  ],
+  "casilleroSteps": [
+   {
+    "title": "Regístrate",
+    "text": "Crea tu cuenta gratis y recibe tu número personal IDBOX.",
+    "image": "/casillero/paso-02.png"
+   },
+   {
+    "title": "Compra en EE. UU.",
+    "text": "Compra en Amazon, Walmart, eBay, Apple o tu tienda favorita.",
+    "image": "/casillero/paso-03.png"
+   },
+   {
+    "title": "Envía a tu casillero",
+    "text": "Usa la dirección de tu casillero y agrega siempre tu IDBOX.",
+    "image": "/casillero/paso-04.png"
+   },
+   {
+    "title": "Notifica tu compra",
+    "text": "Registra la tienda, orden y número de rastreo en la plataforma.",
+    "image": "/casillero/paso-05.png"
+   },
+   {
+    "title": "Recibimos",
+    "text": "Te avisamos cuando el paquete llegue a nuestra bodega.",
+    "image": "/casillero/paso-06.png"
+   },
+   {
+    "title": "Liquida",
+    "text": "Verificamos peso y medidas para generar el valor de tu envío.",
+    "image": "/casillero/paso-07.png"
+   },
+   {
+    "title": "Pagas",
+    "text": "Elige el método de pago disponible que más te convenga.",
+    "image": "/casillero/paso-08.png"
+   },
+   {
+    "title": "Despachamos y recibes",
+    "text": "Despachamos tu envío y lo entregamos en la dirección indicada.",
+    "image": "/casillero/paso-09.png"
+   }
+  ],
+  "paymentMethods": [
+   "PSE",
+   "PayPal",
+   "Zelle"
+  ]
+ },
+ "pages": {
+  "offices": [
+   {
+    "id": "cali",
+    "country": "Colombia",
+    "city": "Cali",
+    "address": "Calle 28 Norte #2 Bis N - 75",
+    "tel": "+576024867979",
+    "lat": 3.46987,
+    "lng": -76.52535,
+    "precision": "aproximada"
+   },
+   {
+    "id": "bogota",
+    "country": "Colombia",
+    "city": "Bogotá",
+    "address": "Carrera 97 #24c - 75 Bodega 47",
+    "tel": "+576017457979",
+    "lat": 4.67668,
+    "lng": -74.13736,
+    "precision": "aproximada"
+   },
+   {
+    "id": "cartagena",
+    "country": "Colombia",
+    "city": "Cartagena",
+    "address": "Carrera 25 #25a-40",
+    "tel": "+576056932740",
+    "lat": 10.40884,
+    "lng": -75.53659,
+    "precision": "aproximada"
+   },
+   {
+    "id": "medellin",
+    "country": "Colombia",
+    "city": "Medellín",
+    "address": "Calle 7S #42-70 Ofi 1513",
+    "tel": "+576046045927",
+    "lat": 6.19778,
+    "lng": -75.57343,
+    "precision": "exacta"
+   },
+   {
+    "id": "miami-doral",
+    "country": "Estados Unidos",
+    "city": "Miami · Bodega central",
+    "address": "2025 NW 102 Ave. #109, Doral FL 33172",
+    "tel": "+13055932152",
+    "lat": 25.79263,
+    "lng": -80.36085,
+    "precision": "exacta"
+   },
+   {
+    "id": "miami-aeropuerto",
+    "country": "Estados Unidos",
+    "city": "Miami · Aeropuerto",
+    "address": "2509B NW 72 Ave., Miami FL 33122",
+    "tel": "+13054363000",
+    "whatsapp": "+17868511185",
+    "email": "aeropuerto@boxexpress.com",
+    "lat": 25.80762,
+    "lng": -80.31316,
+    "precision": "exacta"
+   },
+   {
+    "id": "ny-jackson-heights",
+    "country": "Estados Unidos",
+    "city": "New York · Jackson Heights",
+    "address": "88-23 37 Ave., Jackson Heights NY 11372",
+    "tel": "+17186515500",
+    "whatsapp": "+16466964627",
+    "email": "box.ny@boxexpress.com",
+    "lat": 40.75042,
+    "lng": -73.87849,
+    "precision": "exacta"
+   },
+   {
+    "id": "ny-woodside",
+    "country": "Estados Unidos",
+    "city": "New York · Woodside",
+    "address": "57-19 Roosevelt Ave., Woodside NY 11377",
+    "tel": "+17184762099",
+    "whatsapp": "+16466965427",
+    "email": "boxny2@boxexpress.com",
+    "lat": 40.74541,
+    "lng": -73.90733,
+    "precision": "exacta"
+   },
+   {
+    "id": "nj-morris",
+    "country": "Estados Unidos",
+    "city": "New Jersey · Morris Ave.",
+    "address": "260 Morris Ave., Elizabeth NJ 07208",
+    "tel": "+19083557020",
+    "whatsapp": "+12018840206",
+    "email": "boxnj@boxexpress.com",
+    "lat": 40.66749,
+    "lng": -74.21596,
+    "precision": "exacta"
+   },
+   {
+    "id": "nj-bayway",
+    "country": "Estados Unidos",
+    "city": "New Jersey · Bayway Ave.",
+    "address": "725 Bayway Ave., Elizabeth NJ 07202",
+    "tel": "+19089629024",
+    "whatsapp": "+12018870063",
+    "email": "boxnj2@boxexpress.com",
+    "lat": 40.64892,
+    "lng": -74.21855,
+    "precision": "exacta"
+   },
+   {
+    "id": "boston",
+    "country": "Estados Unidos",
+    "city": "Boston",
+    "address": "52 Bennington St., East Boston MA 02128",
+    "tel": "+16175692037",
+    "whatsapp": "+16177776691",
+    "email": "boxboston@boxexpress.com",
+    "lat": 42.37566,
+    "lng": -71.03699,
+    "precision": "exacta"
+   },
+   {
+    "id": "houston",
+    "country": "Estados Unidos",
+    "city": "Texas · Houston",
+    "address": "5013 Hwy 6 North, Houston TX 77084",
+    "tel": "+12813454610",
+    "whatsapp": "+18328302282",
+    "email": "boxtx@boxexpress.com",
+    "lat": 29.85061,
+    "lng": -95.64565,
+    "precision": "exacta"
+   },
+   {
+    "id": "katy",
+    "country": "Estados Unidos",
+    "city": "Texas · Katy",
+    "address": "21414 Julie Marie Ln., Suite 501, Katy TX 77449",
+    "tel": "+13463224160",
+    "whatsapp": "+17134743032",
+    "email": "boxtx2@boxexpress.com",
+    "lat": 29.78722,
+    "lng": -95.73953,
+    "precision": "exacta"
+   },
+   {
+    "id": "guatemala",
+    "country": "Guatemala",
+    "city": "Ciudad de Guatemala",
+    "address": "Km 18.5 Carretera a El Salvador, atrás de Portal Solé",
+    "tel": "+50266707500",
+    "lat": 14.52959,
+    "lng": -90.46502,
+    "precision": "aproximada"
+   }
+  ],
+  "allFaqs": [
+   {
+    "q": "¿A qué países puedo enviar desde Estados Unidos?",
+    "a": "Boxex atiende Colombia, Venezuela, Ecuador, Perú, México, Guatemala, El Salvador, Nicaragua, Honduras, República Dominicana y Haití. Las modalidades cambian según el país. Consulta Destinos para elegir tu ruta."
+   },
+   {
+    "q": "¿Cómo conozco el costo de mi envío?",
+    "a": "Prepara el país y ciudad de destino, contenido, peso y medidas de tu paquete. Solicita una cotización al equipo de Boxex para confirmar flete, cargos, cobertura y condiciones antes de enviar."
+   },
+   {
+    "q": "¿Qué es un casillero virtual?",
+    "a": "Es una dirección en Estados Unidos para recibir tus compras online. Boxex identifica los paquetes con tu IDBOX y te acompaña en el proceso de despacho. El registro del casillero se ofrece sin costo; el transporte se cotiza por separado."
+   },
+   {
+    "q": "¿Cómo rastreo un paquete?",
+    "a": "Usa el número de guía que recibiste de Boxex. La opción Rastrea tu envío te lleva al sistema oficial de seguimiento. El tracking de la tienda en Estados Unidos puede ser distinto de tu guía Boxex."
+   },
+   {
+    "q": "¿Pueden recoger mi caja en casa?",
+    "a": "Boxex ofrece recogida en casa. Consulta con el equipo la disponibilidad en tu ubicación, el tamaño y contenido de tu caja y las condiciones de recogida."
+   },
+   {
+    "q": "¿Cuánto tarda en llegar?",
+    "a": "El plazo depende del origen, destino, modalidad y proceso aduanero. Pide el tiempo estimado para tu envío específico al cotizar. No todas las rutas tienen los mismos plazos."
+   },
+   {
+    "q": "¿Qué puedo enviar?",
+    "a": "Antes de comprar o empacar, consulta las condiciones y restricciones de Boxex y confirma tu tipo de mercancía con el equipo. Las reglas varían por producto y destino."
+   },
+   {
+    "q": "¿Cómo hago una reclamación?",
+    "a": "Accede a Quejas y reclamos desde Ayuda. Ten a mano tu número de guía y la información del caso para diligenciar el formulario oficial."
+   }
+  ],
+  "journeyStepsFull": [
+   {
+    "title": "Elige a dónde llegará",
+    "text": "Consulta las modalidades disponibles para tu país y cuéntanos qué quieres enviar."
+   },
+   {
+    "title": "Prepara tu paquete",
+    "text": "Confirma la cotización, el contenido y las condiciones. Solicita recogida o visita una oficina."
+   },
+   {
+    "title": "Déjalo en nuestras manos",
+    "text": "El equipo te acompaña en el proceso de recepción y despacho de tu envío."
+   },
+   {
+    "title": "Sigue su recorrido",
+    "text": "Consulta el estado con tu guía Boxex y encuentra ayuda cuando la necesites."
+   }
+  ]
+ },
+ "contact": {
+  "CONTACT_EMAIL": "info@boxexpress.com",
+  "CONTACT_FORM_ENDPOINT": "https://formsubmit.co/ajax/info@boxexpress.com",
+  "phoneChannels": [
+   {
+    "id": "usa",
+    "region": "Estados Unidos",
+    "title": "Línea gratuita en EE. UU.",
+    "detail": "Atención general y recogidas.",
+    "tel": "+18772698646",
+    "telLabel": "1 877 269 8646"
+   },
+   {
+    "id": "co-whatsapp",
+    "region": "Colombia",
+    "title": "WhatsApp Colombia",
+    "detail": "Consultas generales sobre envíos y servicios.",
+    "tel": "+573176410982",
+    "telLabel": "+57 317 641 0982",
+    "whatsapp": "573176410982",
+    "whatsappLabel": "Escribir por WhatsApp"
+   },
+   {
+    "id": "co-nacional",
+    "region": "Colombia",
+    "title": "Línea nacional Colombia",
+    "detail": "Llamada sin costo desde Colombia.",
+    "tel": "018000914043",
+    "telLabel": "01 8000 914 043"
+   },
+   {
+    "id": "casillero",
+    "region": "Colombia",
+    "title": "WhatsApp casillero virtual",
+    "detail": "Registro, IDBOX y compras en Estados Unidos.",
+    "tel": "+573186609888",
+    "telLabel": "+57 318 660 9888",
+    "whatsapp": "573186609888",
+    "whatsappLabel": "Escribir por WhatsApp"
+   },
+   {
+    "id": "recogidas",
+    "region": "Estados Unidos",
+    "title": "WhatsApp recogidas",
+    "detail": "Recogida en casa en EE. UU.",
+    "tel": "+19292154027",
+    "telLabel": "+1 929 215 4027",
+    "whatsapp": "19292154027",
+    "whatsappLabel": "Escribir por WhatsApp"
+   },
+   {
+    "id": "guatemala",
+    "region": "Guatemala",
+    "title": "Oficina Guatemala",
+    "detail": "Atención en Ciudad de Guatemala.",
+    "tel": "+50266707500",
+    "telLabel": "+502 6670 7500"
+   }
+  ],
+  "topics": [
+   {
+    "id": "cotizar",
+    "label": "Cotizar un envío",
+    "hint": "Precio y tiempos para tu paquete",
+    "whatsapp": "573176410982",
+    "faqKeywords": [
+     "costo",
+     "cuánto",
+     "cotiz"
+    ],
+    "fields": [
+     {
+      "name": "Destino",
+      "label": "País de destino",
+      "placeholder": "Ej: Colombia",
+      "required": true,
+      "maxLength": 60
+     },
+     {
+      "name": "Ciudad de origen",
+      "label": "Ciudad de origen en EE. UU.",
+      "placeholder": "Ej: Miami, FL",
+      "maxLength": 60
+     },
+     {
+      "name": "Contenido",
+      "label": "¿Qué vas a enviar?",
+      "placeholder": "Ej: ropa, medicamentos, electrónicos",
+      "required": true,
+      "maxLength": 120
+     },
+     {
+      "name": "Peso aproximado",
+      "label": "Peso aproximado",
+      "placeholder": "Ej: 40 lb",
+      "maxLength": 30
+     }
+    ]
+   },
+   {
+    "id": "casillero",
+    "label": "Casillero virtual",
+    "hint": "Registro, IDBOX y compras en USA",
+    "whatsapp": "573186609888",
+    "faqKeywords": [
+     "casillero",
+     "idbox",
+     "compr"
+    ],
+    "fields": [
+     {
+      "name": "¿Ya tienes casillero?",
+      "label": "¿Ya tienes casillero?",
+      "type": "select",
+      "options": [
+       "Aún no, quiero crearlo",
+       "Sí, ya tengo casillero"
+      ],
+      "required": true
+     },
+     {
+      "name": "IDBOX",
+      "label": "Tu IDBOX (si lo tienes)",
+      "placeholder": "Ej: BX123456",
+      "maxLength": 30
+     }
+    ]
+   },
+   {
+    "id": "rastreo",
+    "label": "Estado de mi envío",
+    "hint": "Dónde está mi paquete",
+    "whatsapp": "573176410982",
+    "faqKeywords": [
+     "rastre",
+     "guía",
+     "paquete"
+    ],
+    "fields": [
+     {
+      "name": "Número de guía",
+      "label": "Número de guía Boxex",
+      "placeholder": "Ej: la que recibiste de Boxex",
+      "required": true,
+      "maxLength": 40
+     },
+     {
+      "name": "Tienda o tracking",
+      "label": "Tracking de la tienda (opcional)",
+      "placeholder": "Si compraste online",
+      "maxLength": 60
+     }
+    ]
+   },
+   {
+    "id": "pagos",
+    "label": "Pagos",
+    "hint": "Pagar una orden o reajuste",
+    "whatsapp": "573176410982",
+    "faqKeywords": [
+     "pago",
+     "pagar",
+     "orden"
+    ],
+    "fields": [
+     {
+      "name": "Número de orden o guía",
+      "label": "Número de orden o guía",
+      "placeholder": "Ej: orden asignada a tu envío",
+      "required": true,
+      "maxLength": 40
+     },
+     {
+      "name": "Medio de pago",
+      "label": "Medio de pago",
+      "type": "select",
+      "options": [
+       "PSE",
+       "PayPal",
+       "Zelle",
+       "Otro / no estoy seguro"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "recogida",
+    "label": "Recogida en casa",
+    "hint": "Que recojan mi paquete",
+    "whatsapp": "19292154027",
+    "faqKeywords": [
+     "recog"
+    ],
+    "fields": [],
+    "redirect": {
+     "href": "/recogida-en-casa#formulario",
+     "label": "Solicitar mi recogida",
+     "text": "Las recogidas tienen su propio formulario: pide cobertura, destino y datos de la caja para que un asesor te confirme la ruta."
+    }
+   },
+   {
+    "id": "comercio",
+    "label": "Exportar o importar",
+    "hint": "Mercancía para tu negocio",
+    "whatsapp": "573176410982",
+    "faqKeywords": [
+     "export",
+     "import",
+     "mercanc"
+    ],
+    "fields": [
+     {
+      "name": "Tipo de operación",
+      "label": "¿Qué necesitas?",
+      "type": "select",
+      "options": [
+       "Exportar desde Colombia",
+       "Importar desde Estados Unidos",
+       "No estoy seguro"
+      ],
+      "required": true
+     },
+     {
+      "name": "Producto",
+      "label": "Producto o mercancía",
+      "placeholder": "Ej: café, textiles, repuestos",
+      "required": true,
+      "maxLength": 120
+     },
+     {
+      "name": "País de origen o destino",
+      "label": "País de origen o destino",
+      "placeholder": "Ej: Estados Unidos",
+      "maxLength": 60
+     }
+    ]
+   },
+   {
+    "id": "oficinas",
+    "label": "Oficinas o ser aliado",
+    "hint": "Sedes, agentes y alianzas",
+    "whatsapp": "573176410982",
+    "faqKeywords": [
+     "oficina",
+     "aliad",
+     "agente"
+    ],
+    "fields": [
+     {
+      "name": "Ciudad de interés",
+      "label": "Ciudad de interés",
+      "placeholder": "Ej: Houston, Cali, Boston",
+      "maxLength": 60
+     },
+     {
+      "name": "Interés",
+      "label": "¿Qué te interesa?",
+      "type": "select",
+      "options": [
+       "Encontrar una oficina",
+       "Ser agente o aliado de Boxex"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "reclamo",
+    "label": "Queja o reclamo",
+    "hint": "Radicar una PQR formal",
+    "whatsapp": "573176410982",
+    "faqKeywords": [
+     "reclam",
+     "queja"
+    ],
+    "fields": [],
+    "redirect": {
+     "href": "/pqr",
+     "label": "Radicar mi PQR",
+     "text": "Las peticiones, quejas, reclamos y sugerencias se radican por el formulario oficial de PQRs, para que queden con trazabilidad."
+    }
+   },
+   {
+    "id": "otro",
+    "label": "Otro tema",
+    "hint": "Cualquier otra pregunta",
+    "whatsapp": "573176410982",
+    "faqKeywords": [],
+    "fields": []
+   }
+  ],
+  "contactMethods": [
+   "WhatsApp",
+   "Llamada",
+   "Correo"
+  ]
+ },
+ "condiciones": {
+  "quickFacts": [
+   {
+    "value": "6",
+    "label": "unidades máximo de un mismo artículo",
+    "hint": "Sin importar color, talla o referencia"
+   },
+   {
+    "value": "USD 2.000",
+    "label": "valor declarado máximo por envío",
+    "hint": "No puede exceder este valor"
+   },
+   {
+    "value": "110 lb",
+    "label": "peso máximo por envío (50 kg)",
+    "hint": "Pregunta a tu agente"
+   },
+   {
+    "value": "118″",
+    "label": "suma máxima de medidas (3 m)",
+    "hint": "Ningún lado puede superar 59″ (1,50 m)"
+   }
+  ],
+  "conditionCategories": [
+   {
+    "id": "envio",
+    "title": "Condiciones de envío",
+    "summary": "Límites de peso, valor y medidas para el servicio courier a Colombia.",
+    "items": [
+     {
+      "id": "condiciones-courier",
+      "title": "Condiciones de envío courier – Colombia",
+      "lists": [
+       [
+        "No está permitido enviar más de seis (6) unidades de un mismo artículo, indiferente de su color, talla o referencia.",
+        "El valor declarado de su envío no puede exceder los USD $2.000.",
+        "El peso no puede superar las 110 libras o 50 kilogramos. Pregunte a su agente.",
+        "La sumatoria de todas las medidas no puede exceder las 118″ o 3 metros, o que uno de sus lados supere las 59″ o 1,50 metros.",
+        "Que no incluya publicaciones que atenten contra la moral y/o buenas costumbres, narcóticos, drogas no autorizadas o mercancía cuya importación esté prohibida. Que no incluya mercancías sobre las cuales existan restricciones legales o administrativas para su importación."
+       ]
+      ]
+     },
+     {
+      "id": "recomendaciones",
+      "title": "Recomendaciones especiales",
+      "lists": [
+       [
+        "Todo el contenido de su envío, sin excepción, debe estar declarado; no se puede omitir información, ya que sería causal de decomiso o aprehensión de su carga por parte de la DIAN (artículo 232, Decreto 2685 de 1999).",
+        "El envío de TV y/o monitores es bajo la responsabilidad y autorización escrita del cliente; Box Express y su compañía de seguros no se hacen responsables por el daño físico que en el transporte internacional pueda experimentar.",
+        "La consolidación de paquetes debe cumplir con las restricciones de peso, cantidad, valor declarado y medidas autorizadas para envíos courier."
+       ]
+      ],
+      "docs": [
+       {
+        "label": "Condiciones para el envío de televisores y monitores (PDF)",
+        "href": "/documents/condiciones/condiciones-envio-televisores.pdf"
+       }
+      ]
+     },
+     {
+      "id": "tiempos",
+      "title": "Frecuencia y tiempos de entrega",
+      "lists": [
+       [
+        "Vuelos diarios desde Estados Unidos (Miami) hacia Colombia (Bogotá).",
+        "Servicio Next Day: 24 horas a Bogotá y 48 horas a ciudades principales.",
+        "Servicio Second Day: 48 horas a Bogotá y 72 horas a ciudades principales.",
+        "Servicio courier regular: de 4 a 6 días hábiles desde Miami."
+       ]
+      ],
+      "note": "Nota: los destinos de re-expedición o rutas especiales dependen de la frecuencia de salida del re-expedidor; el tiempo de entrega después de su llegada a Colombia es de 4 a 6 días hábiles."
+     },
+     {
+      "id": "cobertura",
+      "title": "Cobertura nacional e internacional",
+      "paragraphs": [
+       "Cobertura a nivel nacional: abarca las principales capitales y municipios de los departamentos colombianos.",
+       "Cobertura a nivel internacional: para las exportaciones de tráfico postal se extiende a más de 20 países a nivel mundial, a través de un aliado estratégico."
+      ]
+     },
+     {
+      "id": "rastreo",
+      "title": "Seguimiento o rastreo",
+      "paragraphs": [
+       "BoxEx dispone de medios tecnológicos que permiten actualizar el estado de la carga en su tránsito a través del portal. El cliente podrá realizar el seguimiento o rastreo de sus envíos con el número de guía asignado, el cual se encuentra debajo del código de barras de su recibo."
+      ],
+      "link": {
+       "label": "Rastrear mi envío",
+       "href": "/rastreo"
+      }
+     }
+    ]
+   },
+   {
+    "id": "restricciones",
+    "title": "Artículos restringidos",
+    "summary": "Qué no puedes enviar, en general y por país de destino.",
+    "items": [
+     {
+      "id": "restringidos",
+      "title": "Artículos restringidos (Colombia)",
+      "lists": [
+       [
+        "Cargas peligrosas, inflamables, corrosivas, aerosoles, radioactivas, armas de cualquier clase, vestimenta o artículos de uso oficial o militar, videos o literatura pornográfica, medicinas, alimentos, animales vivos o muertos, artículos de seguridad, desechos orgánicos, hospitalarios, licores y otros que contemple la autoridad aeroportuaria, policial y/o aduanera."
+       ],
+       [
+        "Joyas, piedras finas, metales preciosos, monedas, títulos valores, tarjetas de crédito/débito, dinero en efectivo, artículos considerados patrimonio histórico o cultural, antigüedades, obras de arte, objetos artísticos."
+       ],
+       [
+        "Alucinógenos o cualquier otro tipo de sustancias prohibidas."
+       ]
+      ],
+      "note": "Consulta el documento con restricciones internacionales.",
+      "docs": [
+       {
+        "label": "Artículos restringidos, todos los países (PDF)",
+        "href": "/documents/condiciones/articulos-restringidos-todos-los-paises.pdf"
+       }
+      ]
+     },
+     {
+      "id": "venezuela",
+      "title": "Restricciones generales para Venezuela",
+      "lists": [
+       [
+        "Cargas peligrosas, inflamables, corrosivas, aerosoles, radioactivas, armas de cualquier clase, vestimenta o artículos de uso oficial o militar, videos o literatura pornográfica, alimentos, animales vivos o muertos, artículos de seguridad, desechos orgánicos, hospitalarios, licores y otros que contemple la autoridad aeroportuaria, policial y/o aduanera."
+       ],
+       [
+        "Joyas, piedras finas, metales preciosos, monedas, títulos valores, tarjetas de crédito/débito, dinero en efectivo, artículos considerados patrimonio histórico o cultural, antigüedades, obras de arte, objetos artísticos."
+       ],
+       [
+        "Alucinógenos o cualquier otro tipo de sustancias prohibidas."
+       ]
+      ]
+     },
+     {
+      "id": "mexico",
+      "title": "Restricciones generales para México",
+      "lists": [
+       [
+        "Cargas peligrosas, inflamables, corrosivas, aerosoles, radioactivas, armas de cualquier clase, vestimenta o artículos de uso oficial o militar, videos o literatura pornográfica, alimentos, animales vivos o muertos, artículos de seguridad, desechos orgánicos, hospitalarios, licores y otros que contemple la autoridad aeroportuaria, policial y/o aduanera."
+       ],
+       [
+        "Joyas, piedras finas, metales preciosos, monedas, títulos valores, tarjetas de crédito/débito, dinero en efectivo, artículos considerados patrimonio histórico o cultural, antigüedades, obras de arte, objetos artísticos."
+       ],
+       [
+        "Alucinógenos o cualquier otro tipo de sustancias prohibidas."
+       ]
+      ]
+     },
+     {
+      "id": "guatemala",
+      "title": "Restricciones generales para Guatemala",
+      "lists": [
+       [
+        "Cualquier material inflamable, corrosivo o explosivo, producto con alcohol como su primer ingrediente, productos de limpieza, fuegos artificiales y pólvora, gas, gas lacrimógeno o de pimienta, encendedores."
+       ],
+       [
+        "Armas de fuego y municiones, veneno, envases a presión, herramientas que funcionen con gas, productos perecederos, drogas, máquinas para tatuajes, animales vivos o disecados."
+       ],
+       [
+        "Mercancías con un valor de $1000.00 o más: se realiza un proceso formal de aduanas (costo adicional por trámites y almacenaje)."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "costos",
+    "title": "Impuestos, pagos y costos",
+    "summary": "Impuestos de importación, reajustes de valor, formas de pago y costos adicionales.",
+    "items": [
+     {
+      "id": "impuestos",
+      "title": "Impuestos",
+      "paragraphs": [
+       "La importación de bienes mediante envíos o entregas urgentes está exenta de impuestos cuando su valor declarado es hasta USD $50; si el valor se encuentra entre USD $50,01 y USD $200, se aplica el 19 % de IVA; y cuando supera los USD $200, se causa el 19 % de IVA junto con un 10 % de arancel.",
+       "Todos los envíos quedan sujetos a verificación de aduana."
+      ],
+      "docs": [
+       {
+        "label": "Decreto Legislativo 1474: medidas tributarias (PDF)",
+        "href": "/documents/condiciones/decreto-legislativo-1474-medidas-tributarias.pdf"
+       }
+      ]
+     },
+     {
+      "id": "pagos",
+      "title": "Formas de pago",
+      "lists": [
+       [
+        "Consignación en Banco de Occidente (Colombia)",
+        "Botón PSE (Colombia)",
+        "Punto vía Baloto (Colombia)",
+        "PayPal",
+        "Zelle Transfer",
+        "Blackstone"
+       ]
+      ],
+      "link": {
+       "label": "Ir a pagos",
+       "href": "/pagos"
+      }
+     },
+     {
+      "id": "reajuste",
+      "title": "Reajuste o propuesta de valor",
+      "paragraphs": [
+       "Según el artículo 128 del Decreto 2685/99 se dará lugar a un reajuste de su valor cuando el inspector de aduana considere que el valor declarado es inferior al valor real de la mercancía. Dentro de los cinco (5) días siguientes a la práctica de dicha diligencia, el cliente puede presentar los documentos que acrediten que el valor declarado se ajusta a las normas de valoración o corregir la declaración en la forma prevista en el acta de inspección. Si no está de acuerdo, puede realizar un derecho de petición, en el cual deberá presentar los siguientes documentos:"
+      ],
+      "lists": [
+       [
+        "Fotocopia de la cédula del destinatario.",
+        "Copia de la factura del artículo.",
+        "Recibo de pago."
+       ]
+      ],
+      "note": "Importante: el derecho de petición no procederá si no cumple con los requisitos exigidos para la modalidad de tráfico postal o envíos urgentes."
+     },
+     {
+      "id": "pago-reajuste",
+      "title": "Pago del reajuste o propuesta de valor",
+      "paragraphs": [
+       "Después de notificado el reajuste al cliente, y para poder finalizar el trámite de importación de su envío según el Estatuto Aduanero Colombiano (Decreto 2685 de 1999) por concepto de IVA y arancel, se deberá cancelar dicho valor dentro del mismo mes que diera lugar al reajuste. Después de vencida la primera fecha contará con 30 días adicionales para legalizar su envío mediante el pago del 15 % adicional por concepto de rescate de la mercancía, además de los gastos de almacenamiento que se hayan causado (artículo 231, Decreto 2685 de 1999). Transcurridos los términos establecidos en la ley sin que la mercancía se hubiere legalizado, esta será procesada como abandono y la Dirección de Impuestos y Aduanas Nacionales podrá disponer de la misma por ser de propiedad de la Nación."
+      ]
+     },
+     {
+      "id": "adicionales",
+      "title": "Costos adicionales",
+      "lists": [
+       [
+        "Bodegaje: los paquetes que ingresen a la bodega de Miami tendrán los primeros 20 días gratis de almacenamiento; posterior a este tiempo se cobrará $20,00 por mes.",
+        "Devolución de paquetes IN/OUT: en caso de que la carga no cumpla con los requisitos exigidos por la DIAN o que el cliente decida retirar su paquete, tendrá un costo de USD $20,00.",
+        "Reempaque: la consolidación de hasta tres (3) paquetes es gratis; después del tercer paquete se cobra USD $1 por paquete reempacado.",
+        "División: se cobra USD $1 por cada paquete dividido."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "seguro",
+    "title": "Seguro y mercancía",
+    "summary": "Cobertura del seguro, mercancía en abandono y autorización publicitaria.",
+    "items": [
+     {
+      "id": "seguro",
+      "title": "Seguro",
+      "lists": [
+       [
+        "BoxEx será responsable por el pago del seguro en caso de pérdida total de la caja de acuerdo al valor asegurado por el cliente, con un monto máximo hasta USD $500.",
+        "El seguro solo ampara el valor asegurado de la carga y no el valor declarado, excluyendo el valor del flete.",
+        "El seguro no cubre averías o pérdidas parciales; solo cubre falta de entrega total de la caja.",
+        "El reclamo solo se puede presentar dentro de los 3 días hábiles siguientes al recibo del envío.",
+        "El seguro no cubre mercancía no declarada o manifestada por el remitente.",
+        "El cliente da fe de que lo declarado en la guía de transporte es lo correcto y no habrá lugar a un reclamo por mercancía no manifestada o asegurada.",
+        "El seguro no cubre daños o averías en artículos clasificados como delicados, tales como vidrio, porcelana y productos similares. Estos elementos deben contar con un embalaje adecuado y viajan exclusivamente bajo la responsabilidad del cliente."
+       ]
+      ]
+     },
+     {
+      "id": "abandono",
+      "title": "Mercancía en abandono",
+      "paragraphs": [
+       "El cliente deberá notificar la llegada de su carga a BoxEx para su instrucción de despacho; si pasados sesenta (60) días calendario no se ha recibido dicha notificación ni el pago del valor del envío previamente informado, BoxEx declarará la carga en abandono.",
+       "Debido a que los paquetes cumplieron el tiempo máximo de permanencia en bodega, una vez cumplido el tiempo la carga será entregada al área correspondiente para el control y abandono de los mismos, y no se encontrará disponible para despacharse en un futuro."
+      ]
+     },
+     {
+      "id": "publicidad",
+      "title": "Información publicitaria y/o promocional",
+      "paragraphs": [
+       "El cliente autoriza a Box Express el envío de publicidad y/o promociones a través de mensajes de texto, correo electrónico, llamada telefónica, impresos o información en la guía."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "datos",
+    "title": "Protección de datos personales",
+    "summary": "Cómo trata Boxex tu información personal.",
+    "items": [
+     {
+      "id": "datos",
+      "title": "Política de protección y privacidad de datos personales",
+      "paragraphs": [
+       "BOXEXPRESS COURIER S.A.S., en cumplimiento de lo dispuesto por la Ley 1581 de 2012, que regula la recolección y tratamiento de los datos de carácter personal y establece las garantías legales que deben cumplir todas las personas en Colombia para el debido tratamiento de dicha información, expide las siguientes políticas y procedimientos que desarrollan la seguridad de la información para el tratamiento de datos personales dentro de la organización."
+      ],
+      "docs": [
+       {
+        "label": "Política de tratamiento de datos personales (PDF)",
+        "href": "/documents/legal/politica-tratamiento-datos-personales.pdf"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "contractDoc": {
+   "label": "Contrato de prestación de servicios postales (PDF)",
+   "href": "/documents/condiciones/contrato-prestacion-servicios-postales.pdf"
+  }
+ },
+ "legal": {
+  "legalCategoryMeta": [
+   {
+    "id": "postal",
+    "title": "Normatividad postal",
+    "text": "Leyes, resoluciones y reportes del servicio postal en Colombia."
+   },
+   {
+    "id": "usuarios",
+    "title": "Información para usuarios",
+    "text": "Contrato, derechos, datos personales y normas de importación."
+   },
+   {
+    "id": "cumplimiento",
+    "title": "Cumplimiento y ética",
+    "text": "Manuales de prevención de riesgos y transparencia empresarial."
+   }
+  ],
+  "legalDocuments": [
+   {
+    "id": "ley-1369",
+    "title": "Régimen de los Servicios Postales · Ley 1369 de 2009",
+    "description": "Establece el régimen general de prestación de los servicios postales en Colombia y las entidades encargadas de su regulación, vigilancia y control.",
+    "category": "postal",
+    "file": "/documents/legal/ley-1369-de-2009-regimen-servicios-postales.pdf",
+    "meta": "El Congreso de Colombia · Ley 1369 de 2009",
+    "keywords": "ley postal régimen"
+   },
+   {
+    "id": "res-2959",
+    "title": "Reportes de Información · Resolución 2959 de 2010",
+    "description": "Régimen de reporte de información de los operadores de servicios postales ante la Comisión de Regulación de Comunicaciones (CRC).",
+    "category": "postal",
+    "file": "/documents/legal/resolucion-2959-de-2010-reportes-informacion.pdf",
+    "meta": "Comisión de Regulación de Comunicaciones (CRC) · Resolución 2959 de 2010",
+    "keywords": "crc reportes operadores"
+   },
+   {
+    "id": "res-3038",
+    "title": "Régimen de Protección al Usuario Postal · Resolución 3038 de 2011",
+    "description": "Derechos y obligaciones de los usuarios, procedimientos de PQR, indemnizaciones y demás disposiciones relacionadas con la prestación de los servicios postales.",
+    "category": "postal",
+    "file": "/documents/pqr/resolucion-crc-3038-2011.pdf",
+    "meta": "Comisión de Regulación de Comunicaciones (CRC) · Resolución 3038 de 2011",
+    "keywords": "pqr reclamación indemnización usuario"
+   },
+   {
+    "id": "contrato",
+    "title": "Contrato Box Express · Prestación de servicios postales",
+    "description": "Obligaciones de Box Express y del usuario, derechos, condiciones de entrega y mecanismos para la presentación de PQR.",
+    "category": "usuarios",
+    "file": "/documents/condiciones/contrato-prestacion-servicios-postales.pdf",
+    "meta": "Box Express Courier S.A.S. · Contrato de prestación de servicios postales",
+    "keywords": "contrato condiciones entrega"
+   },
+   {
+    "id": "deberes-derechos",
+    "title": "Deberes y derechos de nuestros usuarios",
+    "description": "Información importante sobre los deberes y derechos de los usuarios del servicio postal de Box Express (mismo documento que publica el sitio oficial).",
+    "category": "usuarios",
+    "file": "/documents/pqr/resolucion-crc-3038-2011.pdf",
+    "meta": "Box Express Courier S.A.S. · Información para usuarios",
+    "keywords": "derechos usuario"
+   },
+   {
+    "id": "decreto-2142",
+    "title": "Decreto 2142 de 2016 · Importación de celulares",
+    "description": "Disposiciones para la importación de teléfonos móviles y celulares, incluyendo condiciones aplicables a tráfico postal y envíos urgentes.",
+    "category": "usuarios",
+    "file": "/documents/legal/decreto-2142-de-2016.pdf",
+    "meta": "Ministerio de Comercio, Industria y Turismo · Decreto 2142 del 23 de diciembre de 2016",
+    "keywords": "celulares importación aduana"
+   },
+   {
+    "id": "datos",
+    "title": "Política de Tratamiento de Datos Personales",
+    "description": "Derechos de los titulares, consultas y reclamos, y tratamiento y conservación de la información. Incluye expresamente a Box Express Courier S.A.S. dentro de su alcance.",
+    "category": "usuarios",
+    "file": "/documents/legal/politica-tratamiento-datos-personales.pdf",
+    "meta": "Código PG-D-15 · Versión 01 · Vigente desde el 1 de septiembre de 2023",
+    "keywords": "habeas data privacidad ley 1581"
+   },
+   {
+    "id": "ptee",
+    "title": "Manual PTEE · Políticas de Cumplimiento",
+    "description": "Programa de Transparencia y Ética Empresarial, supervisado por la Superintendencia de Sociedades. Establece los controles de VALLEYGROUP frente a riesgos de soborno transnacional y corrupción.",
+    "category": "cumplimiento",
+    "file": "/documents/legal/manual-ptee.pdf",
+    "meta": "Código PTEE-M-01 · Versión 01 · Vigente desde el 18 de febrero de 2025",
+    "keywords": "ética soborno corrupción transparencia"
+   },
+   {
+    "id": "sagrilaft",
+    "title": "Manual SAGRILAFT · Versión corporativa",
+    "description": "Sistema de Autocontrol y Gestión del Riesgo Integral de Lavado de Activos, Financiamiento del Terrorismo y Financiamiento de la Proliferación de Armas de Destrucción Masiva. Aplica a todas las empresas de Valley Group, incluyendo Box Express.",
+    "category": "cumplimiento",
+    "file": "/documents/legal/manual-sagrilaft-corporativo.pdf",
+    "meta": "Código CU-M-01 C · Versión 1 · Vigente desde el 31 de marzo de 2025",
+    "keywords": "lavado activos terrorismo riesgo"
+   }
+  ]
+ },
+ "heroSlides": {
+  "fallbackSlide": {
+   "id": "video-personajes-mundo",
+   "kind": "brand",
+   "type": "video",
+   "src": "/assets/hero-video.mp4",
+   "poster": "/assets/boxex-characters-hero.png",
+   "duration": 9000
+  },
+  "heroSlides": [
+   {
+    "id": "halloween-casillero",
+    "kind": "campaign",
+    "src": "/promos/halloween-casillero.webp",
+    "alt": "Boxy vestido de vampiro, Boxyta de bruja y Boxella de calabaza caminan juntos por un sendero mágico de Halloween.",
+    "objectPosition": "88% center",
+    "duration": 8000,
+    "until": "2026-11-01",
+    "kicker": "Magia de Halloween · Casillero virtual",
+    "title": "Este Halloween, tus compras",
+    "accent": "también llegan.",
+    "steps": [
+     {
+      "title": "Compra",
+      "text": "en tiendas de USA o de cualquier país"
+     },
+     {
+      "title": "Envía",
+      "text": "a nuestro casillero en Miami"
+     },
+     {
+      "title": "Recibe",
+      "text": "en la puerta de tu casa"
+     }
+    ],
+    "actions": [
+     {
+      "label": "Abrir el mío",
+      "href": "https://clientes.boxexpress.com/register"
+     },
+     {
+      "label": "WhatsApp +57 318 660 9888",
+      "href": "https://wa.me/573186609888?text=Hola%20Boxex%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20casillero%20virtual"
+     }
+    ]
+   },
+   {
+    "id": "halloween-30",
+    "kind": "campaign",
+    "src": "/promos/halloween-30.webp",
+    "alt": "Boxella disfrazada de calabaza sostiene su canasta llena de paquetes en un porche de Halloween.",
+    "objectPosition": "85% center",
+    "duration": 7000,
+    "until": "2026-11-01",
+    "kicker": "La magia de Halloween · Viaja con Boxex",
+    "title": "Envía tus cajas de",
+    "accent": "30 libras.",
+    "rates": {
+     "lead": "Desde nuestras oficinas en",
+     "rows": [
+      {
+       "origin": "New York · New Jersey · Boston",
+       "price": "USD 55.20"
+      },
+      {
+       "origin": "Miami",
+       "price": "USD 52.20"
+      },
+      {
+       "origin": "Texas",
+       "price": "USD 62.70"
+      }
+     ],
+     "footnote": "Paquetería aérea hacia Colombia",
+     "badge": "Más seguro",
+     "legal": "*Aplican cargos y condiciones."
+    },
+    "actions": [
+     {
+      "label": "Cotizar mi envío",
+      "href": "/cotizar?destino=colombia"
+     },
+     {
+      "label": "Hablar por WhatsApp",
+      "href": "https://wa.me/573186609888?text=Hola%20Boxex%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20casillero%20virtual"
+     }
+    ]
+   },
+   {
+    "id": "halloween-40",
+    "kind": "campaign",
+    "src": "/promos/halloween-40.webp",
+    "alt": "Boxyta disfrazada de bruja con su varita mágica frente a una luna llena, mientras un paquete flota.",
+    "objectPosition": "85% center",
+    "duration": 7000,
+    "until": "2026-11-01",
+    "kicker": "La magia de Halloween · Viaja con Boxex",
+    "title": "Envía tus cajas de",
+    "accent": "40 libras.",
+    "rates": {
+     "lead": "Desde nuestras oficinas en",
+     "rows": [
+      {
+       "origin": "New York · New Jersey · Boston",
+       "price": "USD 73.60"
+      },
+      {
+       "origin": "Miami",
+       "price": "USD 69.60"
+      },
+      {
+       "origin": "Texas",
+       "price": "USD 83.60"
+      }
+     ],
+     "footnote": "Paquetería aérea hacia Colombia",
+     "badge": "Más seguro",
+     "legal": "*Aplican cargos y condiciones."
+    },
+    "actions": [
+     {
+      "label": "Cotizar mi envío",
+      "href": "/cotizar?destino=colombia"
+     },
+     {
+      "label": "Hablar por WhatsApp",
+      "href": "https://wa.me/573186609888?text=Hola%20Boxex%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20casillero%20virtual"
+     }
+    ]
+   },
+   {
+    "id": "halloween-50",
+    "kind": "campaign",
+    "src": "/promos/halloween-50.webp",
+    "alt": "Boxy disfrazado de vampiro señala el camino frente a una casona de Halloween, con paquetes a sus pies.",
+    "objectPosition": "85% center",
+    "duration": 7000,
+    "until": "2026-11-01",
+    "kicker": "La magia de Halloween · Viaja con Boxex",
+    "title": "Envía tus cajas de",
+    "accent": "50 libras.",
+    "rates": {
+     "lead": "Desde nuestras oficinas en",
+     "rows": [
+      {
+       "origin": "New York · New Jersey · Boston",
+       "price": "USD 92.00"
+      },
+      {
+       "origin": "Miami",
+       "price": "USD 87.00"
+      },
+      {
+       "origin": "Texas",
+       "price": "USD 104.50"
+      }
+     ],
+     "footnote": "Paquetería aérea hacia Colombia",
+     "badge": "Más seguro",
+     "legal": "*Aplican cargos y condiciones."
+    },
+    "actions": [
+     {
+      "label": "Cotizar mi envío",
+      "href": "/cotizar?destino=colombia"
+     },
+     {
+      "label": "Hablar por WhatsApp",
+      "href": "https://wa.me/573186609888?text=Hola%20Boxex%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20casillero%20virtual"
+     }
+    ]
+   }
+  ]
+ },
+ "pickup": {
+  "PICKUP_FORM_ENDPOINT": "https://formsubmit.co/ajax/recogidas@boxex.us",
+  "PICKUP_WHATSAPP_URL": "https://wa.me/19292154027",
+  "PICKUP_PHONE": "+18772698646",
+  "PICKUP_PHONE_LABEL": "1 877 269 8646",
+  "pickupZones": [
+   "New York",
+   "New Jersey",
+   "Boston",
+   "Miami",
+   "Texas"
+  ],
+  "pickupModes": [
+   {
+    "name": "Driver BOXEX",
+    "badge": "Recogida directa",
+    "text": "Un conductor de BOXEX pasa por tu paquete en nuestras zonas de cobertura.",
+    "points": [
+     "Zonas: New York, New Jersey, Boston, Miami, Texas.",
+     "Peso mínimo: 30 libras.",
+     "Un asesor confirma la cobertura y agenda la recogida."
+    ]
+   },
+   {
+    "name": "UPS",
+    "badge": "Otros estados",
+    "text": "Si estás fuera de nuestras rutas o muy lejos, revisamos la recogida por medio de UPS.",
+    "points": [
+     "Cobertura en otros estados de EE. UU.",
+     "Peso mínimo: 20 libras.",
+     "Un asesor revisa la opción y las condiciones contigo."
+    ]
+   }
+  ],
+  "pickupSteps": [
+   {
+    "title": "Solicita tu recogida",
+    "text": "Déjanos tus datos básicos, tu ubicación y el destino de tu envío."
+   },
+   {
+    "title": "Confirmamos cobertura",
+    "text": "Un asesor de BOXEX se comunica contigo para confirmar cobertura y condiciones."
+   },
+   {
+    "title": "Recogemos tu paquete",
+    "text": "Pasamos por él con un driver BOXEX o por UPS, según tu ubicación."
+   },
+   {
+    "title": "Lo enviamos a tu familia",
+    "text": "Tu paquete viaja de forma segura a 11 países de Latinoamérica."
+   }
+  ]
+ },
+ "aliados": {
+  "AGENT_FORM_ENDPOINT": "https://formsubmit.co/ajax/info@boxexpress.com",
+  "agentSections": [
+   {
+    "title": "1 · Datos de tu empresa",
+    "fields": [
+     {
+      "name": "Compañía",
+      "label": "Compañía",
+      "placeholder": "Nombre de tu empresa",
+      "autoComplete": "organization",
+      "required": true,
+      "maxLength": 120
+     },
+     {
+      "name": "Nombre",
+      "label": "Nombre",
+      "placeholder": "Nombre y apellido",
+      "autoComplete": "name",
+      "required": true,
+      "maxLength": 120
+     },
+     {
+      "name": "Dirección",
+      "label": "Dirección",
+      "placeholder": "Calle, número, local",
+      "autoComplete": "street-address",
+      "required": true,
+      "maxLength": 160
+     },
+     {
+      "name": "Departamento/Estado",
+      "label": "Departamento / Estado",
+      "placeholder": "Ej: Antioquia, Florida",
+      "autoComplete": "address-level1",
+      "required": true,
+      "maxLength": 80
+     },
+     {
+      "name": "Ciudad",
+      "label": "Ciudad",
+      "placeholder": "Ej: Medellín, Miami",
+      "autoComplete": "address-level2",
+      "required": true,
+      "maxLength": 80
+     },
+     {
+      "name": "Código postal",
+      "label": "Código postal",
+      "placeholder": "Ej: 050001 / 33172",
+      "autoComplete": "postal-code",
+      "required": true,
+      "maxLength": 20
+     }
+    ]
+   },
+   {
+    "title": "2 · Datos de contacto",
+    "fields": [
+     {
+      "name": "Teléfono",
+      "label": "Teléfono",
+      "placeholder": "+57 300 000 0000",
+      "type": "tel",
+      "autoComplete": "tel",
+      "required": true,
+      "maxLength": 30
+     },
+     {
+      "name": "FAX",
+      "label": "FAX",
+      "placeholder": "Si tienes",
+      "type": "tel",
+      "maxLength": 30
+     },
+     {
+      "name": "E-Mail",
+      "label": "Correo electrónico",
+      "placeholder": "correo@empresa.com",
+      "type": "email",
+      "autoComplete": "email",
+      "required": true,
+      "maxLength": 120
+     }
+    ]
+   },
+   {
+    "title": "3 · Referencia comercial",
+    "fields": [
+     {
+      "name": "Compañía (referencia comercial)",
+      "label": "Compañía",
+      "placeholder": "Empresa que te recomienda",
+      "required": true,
+      "maxLength": 120
+     },
+     {
+      "name": "Nombre (referencia comercial)",
+      "label": "Nombre",
+      "placeholder": "Persona de contacto",
+      "required": true,
+      "maxLength": 120
+     },
+     {
+      "name": "Teléfono (referencia comercial)",
+      "label": "Teléfono",
+      "placeholder": "+57 300 000 0000",
+      "type": "tel",
+      "required": true,
+      "maxLength": 30
+     }
+    ]
+   }
+  ],
+  "agentSteps": [
+   {
+    "title": "Diligencia el formulario",
+    "text": "Cuéntanos de tu empresa, cómo contactarte y una referencia comercial."
+   },
+   {
+    "title": "Evaluamos tu solicitud",
+    "text": "El equipo de Boxex revisa la información de tu empresa y de tu referencia."
+   },
+   {
+    "title": "Te contactamos",
+    "text": "Un asesor se comunica contigo para explicarte las condiciones de vinculación."
+   }
+  ]
+ },
+ "encuesta": {
+  "SURVEY_ENDPOINT": "https://formsubmit.co/ajax/mercadeo@boxex.us",
+  "serviceOptions": [
+   "Envío de paquete o caja",
+   "Recogida a domicilio",
+   "Casillero virtual",
+   "Otro"
+  ],
+  "originOptions": [
+   "New York",
+   "New Jersey",
+   "Boston",
+   "Miami",
+   "Texas",
+   "San Antonio",
+   "Austin",
+   "Otra ciudad"
+  ],
+  "officesByOrigin": {
+   "New York": [
+    "Jackson Heights",
+    "Woodside"
+   ],
+   "New Jersey": [
+    "Morris",
+    "Bayway"
+   ],
+   "Texas": [
+    "Houston",
+    "Katy"
+   ],
+   "Miami": [
+    "Aeropuerto",
+    "Oficina central"
+   ]
+  },
+  "countryOptions": [
+   "Colombia",
+   "Ecuador",
+   "El Salvador",
+   "Guatemala",
+   "Haití",
+   "Honduras",
+   "México",
+   "Nicaragua",
+   "Perú",
+   "República Dominicana",
+   "Venezuela"
+  ],
+  "sourceOptions": [
+   "Referido",
+   "Facebook",
+   "Instagram",
+   "Página web",
+   "Otro"
+  ],
+  "differenceOptions": [
+   "Confianza y seguridad en el proceso",
+   "Buenas tarifas",
+   "Rapidez y cumplimiento en la entrega",
+   "Cobertura de oficinas y puntos de atención",
+   "Facilidad para enviar y comunicarse",
+   "Acompañamiento durante el envío",
+   "Variedad de destinos",
+   "Promociones o descuentos",
+   "Experiencia previa positiva o recomendación",
+   "Otro"
+  ],
+  "ratingLabels": {
+   "1": "Muy mala",
+   "2": "Mala",
+   "3": "Regular",
+   "4": "Buena",
+   "5": "Excelente"
+  },
+  "steps": [
+   {
+    "id": "service",
+    "question": "¿Qué servicio utilizaste con Boxex?",
+    "bubble": "¡Hola! Cuéntanos tu experiencia."
+   },
+   {
+    "id": "origin",
+    "question": "¿Desde qué ciudad u oficina realizaste el envío?",
+    "bubble": "Vamos muy bien."
+   },
+   {
+    "id": "country",
+    "question": "¿Hacia qué país se realizó el envío?",
+    "bubble": "¡Qué lindo destino!"
+   },
+   {
+    "id": "source",
+    "question": "¿Cómo te enteraste de nuestros servicios?",
+    "bubble": "Nos encanta saberlo."
+   },
+   {
+    "id": "difference",
+    "question": "¿Qué crees que hace diferente a Boxex frente a otras empresas de envío?",
+    "bubble": "Puedes elegir varias."
+   },
+   {
+    "id": "recommend",
+    "question": "¿Recomendarías nuestros servicios a otras personas?",
+    "bubble": "Sé sincero, nos ayuda a mejorar."
+   },
+   {
+    "id": "rating",
+    "question": "¿Cómo calificarías tu experiencia general con Boxex?",
+    "bubble": "¡Ya casi terminamos!"
+   },
+   {
+    "id": "contact",
+    "question": "¿Deseas ser contactado por uno de nuestros asesores?",
+    "bubble": "Último paso, ¡gracias!"
+   }
+  ],
+  "emptyAnswers": {
+   "service": "",
+   "otherService": "",
+   "origin": "",
+   "office": "",
+   "otherCity": "",
+   "country": "",
+   "source": "",
+   "otherSource": "",
+   "difference": [],
+   "otherDifference": "",
+   "recommend": "",
+   "recommendWhy": "",
+   "rating": 0,
+   "contact": "",
+   "fullName": "",
+   "phone": "",
+   "email": "",
+   "privacy": false
+  }
+ },
+ "pagos": {
+  "payMethods": [
+   {
+    "id": "paypal",
+    "label": "PayPal",
+    "coverage": "Colombia y Estados Unidos",
+    "src": "https://forms.controlboxexpress.com/app/pagoPaypal",
+    "height": 190,
+    "steps": [
+     "Digita el número de orden que se te ha asignado.",
+     "Haz clic en el botón PAGAR AHORA.",
+     "Si no tienes una cuenta, haz clic en la opción Abrir una cuenta y diligencia el formulario.",
+     "Una vez tengas tu cuenta de PayPal, disfruta de los beneficios de realizar pagos seguros por internet."
+    ]
+   },
+   {
+    "id": "tarjeta",
+    "label": "Tarjeta",
+    "coverage": "Estados Unidos",
+    "src": "https://forms.controlboxexpress.com/app/pagoBlackstone",
+    "height": 350,
+    "steps": [
+     "Digita el número de orden que se te ha asignado.",
+     "Haz clic en el botón CONTINUAR.",
+     "Selecciona el método de pago.",
+     "Ingresa la información de tu tarjeta en el formulario."
+    ]
+   }
+  ],
+  "colombiaMethods": [
+   {
+    "name": "Banco de Occidente",
+    "logo": "/pagos/occidente.webp",
+    "width": 1155,
+    "height": 243
+   },
+   {
+    "name": "PSE",
+    "logo": "/pagos/pse.webp",
+    "width": 240,
+    "height": 240
+   },
+   {
+    "name": "Baloto",
+    "logo": "/pagos/baloto.webp",
+    "width": 877,
+    "height": 311
+   }
+  ],
+  "PAY_PBX_CO": {
+   "tel": "+576024867979",
+   "label": "(2) 486 79 79"
+  }
+ }
+}

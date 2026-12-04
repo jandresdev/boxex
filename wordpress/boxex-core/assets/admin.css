@@ -1,0 +1,8 @@
+.bxc-fields th { width: 220px; }
+.bxc-thumb { max-width: 260px; height: auto; border-radius: 6px; border: 1px solid #dcdcde; background: #f6f7f7; display: block; }
+.bxc-dim { display: block; margin-top: 4px; color: #646970; font-size: 12px; }
+.bxc-media .bxc-preview:empty { display: none; }
+.bxc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; margin: 12px 0 24px; }
+.bxc-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 14px 16px; }
+.bxc-card h3 { margin: 0 0 10px; font-size: 14px; }
+.bxc-wrap .description { max-width: 640px; }
