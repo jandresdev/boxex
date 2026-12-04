@@ -15,7 +15,7 @@ function bxc_login_styles() {
 }
 
 function bxc_login_style() {
-	$s = (string) bx_opt( 'login_style', 'azul' );
+	$s = (string) bx_opt( 'login_style', 'rutas' );
 	return isset( bxc_login_styles()[ $s ] ) ? $s : 'azul';
 }
 

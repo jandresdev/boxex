@@ -51,7 +51,7 @@ function bxc_settings_schema() {
 		'acceso'      => array(
 			'title'  => 'Acceso',
 			'fields' => array(
-				array( 'key' => 'login_style', 'label' => 'Estilo de la pantalla de acceso', 'type' => 'select', 'options' => bxc_login_styles(), 'default' => 'azul', 'help' => 'Usa el logo de «Marca e imágenes». La dirección de acceso se cambia en Ajustes → Generales (plugin WPS Hide Login).' ),
+				array( 'key' => 'login_style', 'label' => 'Estilo de la pantalla de acceso', 'type' => 'select', 'options' => bxc_login_styles(), 'default' => 'rutas', 'help' => 'Usa el logo de «Marca e imágenes». La dirección de acceso se cambia en Ajustes → Generales (plugin WPS Hide Login).' ),
 			),
 		),
 		'contacto'    => array(
