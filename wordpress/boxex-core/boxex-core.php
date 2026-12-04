@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Boxex Core
  * Description:       Contenido y panel de edición del sitio Boxex: servicios, destinos, oficinas, preguntas frecuentes, carrusel del inicio, documentos legales, condiciones, formularios y administrador de imágenes y heros. Requiere el tema "Boxex".
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      8.0
  * Author:            j-developer.com
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BXC_VERSION', '1.0.0' );
+define( 'BXC_VERSION', '1.0.1' );
 define( 'BXC_FILE', __FILE__ );
 define( 'BXC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BXC_URL', plugin_dir_url( __FILE__ ) );
@@ -27,6 +27,7 @@ require_once BXC_DIR . 'inc/options.php';
 require_once BXC_DIR . 'inc/forms.php';
 require_once BXC_DIR . 'inc/seed.php';
 require_once BXC_DIR . 'inc/admin.php';
+require_once BXC_DIR . 'inc/login.php';
 
 register_activation_hook(
 	__FILE__,

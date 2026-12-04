@@ -48,6 +48,12 @@ function bxc_settings_schema() {
 				array( 'key' => 'home_video', 'label' => 'Inicio: video de marca (MP4)', 'type' => 'file', 'help' => 'MP4 H.264, 1920 × 1080 px, 24 fps, ≈ 10 s, sin audio, máx. 8 MB.' ),
 			),
 		),
+		'acceso'      => array(
+			'title'  => 'Acceso',
+			'fields' => array(
+				array( 'key' => 'login_style', 'label' => 'Estilo de la pantalla de acceso', 'type' => 'select', 'options' => bxc_login_styles(), 'default' => 'azul', 'help' => 'Usa el logo de «Marca e imágenes». La dirección de acceso se cambia en Ajustes → Generales (plugin WPS Hide Login).' ),
+			),
+		),
 		'contacto'    => array(
 			'title'  => 'Contacto',
 			'fields' => array(
