@@ -2,11 +2,11 @@
 
 ## 1. Requisitos
 - WordPress 6.5 o superior, PHP 7.4 o superior (recomendado 8.1+), HTTPS activo.
-- Dos paquetes: `boxex-core.zip` (plugin: contenido y panel) y `boxex.zip` (tema: diseño).
+- Dos paquetes: `boxex-core-<versión>.zip` (plugin: contenido y panel) y `boxex-theme-<versión>.zip` (tema: diseño).
 
 ## 2. Instalación (orden obligatorio)
-1. **Plugins → Añadir nuevo → Subir plugin** → `boxex-core.zip` → Activar.
-2. **Apariencia → Temas → Añadir nuevo → Subir tema** → `boxex.zip` → Activar.
+1. **Plugins → Añadir nuevo → Subir plugin** → `boxex-core-<versión>.zip` → Activar.
+2. **Apariencia → Temas → Añadir nuevo → Subir tema** → `boxex-theme-<versión>.zip` → Activar.
 3. Al activar el plugin se cargan automáticamente imágenes, PDF y video, se crean las páginas, servicios, destinos, oficinas, documentos legales y los menús (Principal, Superior y Pie). El proceso es idempotente: no duplica contenido si se repite.
 4. **Ajustes → Enlaces permanentes** → elegir "Nombre de la entrada" y guardar (una sola vez).
 5. **Ajustes → Lectura** → "Una página estática": página de inicio = *Inicio*.

@@ -5,7 +5,9 @@
  * Version:           1.0.0
  * Requires at least: 6.5
  * Requires PHP:      8.0
- * Author:            Boxex
+ * Author:            j-developer.com
+ * Author URI:        https://j-developer.com
+ * Plugin URI:        https://j-developer.com
  * Text Domain:       boxex-core
  * License:           GPL-2.0-or-later
  */
