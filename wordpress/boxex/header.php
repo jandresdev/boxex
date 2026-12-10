@@ -22,6 +22,7 @@ $quote_url = bx_url( '/cotizar' );
 			<a href="<?php echo esc_url( $it[1] ); ?>" class="shrink-0 hover:underline"<?php echo bx_link_attrs( $it[1] ); // phpcs:ignore WordPress.Security.EscapeOutput ?>><?php echo esc_html( $it[0] ); ?></a>
 		<?php endforeach; ?>
 	</nav>
+	<?php if ( function_exists( 'bxi_switcher' ) ) { echo bxi_switcher( 'bar' ); /* phpcs:ignore WordPress.Security.EscapeOutput */ } ?>
 </div>
 
 <header class="bx-header sticky top-10 z-40 border-b border-brand-line bg-white shadow-[0_8px_30px_rgba(1,22,137,0.08)]">
@@ -56,7 +57,8 @@ $quote_url = bx_url( '/cotizar' );
 				<a href="<?php echo esc_url( $it[1] ); ?>"<?php echo $it[2] ? ' aria-current="page"' : ''; ?> class="rounded-lg px-4 py-3 text-[15px] font-medium <?php echo $it[2] ? 'bg-brand-pale text-brand-blue' : 'text-brand-blue/80 hover:bg-brand-pale'; ?>"><?php echo esc_html( $it[0] ); ?></a>
 			<?php endforeach; ?>
 		</nav>
-		<a href="<?php echo esc_url( $quote_url ); ?>" class="mt-auto flex items-center justify-center rounded-full bg-brand-gold px-5 py-3 text-sm font-semibold text-brand-blue shadow-[0_10px_25px_rgba(214,179,106,0.35)]">Cotizar envío</a>
+		<div class="mt-auto pt-6"><?php if ( function_exists( 'bxi_switcher' ) ) { echo bxi_switcher( 'menu' ); /* phpcs:ignore WordPress.Security.EscapeOutput */ } ?></div>
+		<a href="<?php echo esc_url( $quote_url ); ?>" class="flex items-center justify-center rounded-full bg-brand-gold px-5 py-3 text-sm font-semibold text-brand-blue shadow-[0_10px_25px_rgba(214,179,106,0.35)]">Cotizar envío</a>
 	</div>
 </div>
 

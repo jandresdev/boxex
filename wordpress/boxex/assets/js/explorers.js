@@ -2,6 +2,8 @@
 (function () {
 	'use strict';
 	var U = window.BXU;
+	/* Texto en el que se busca: el original en español y, en otros idiomas, también el texto visible traducido. */
+	var hay = function (el) { if (U.lang === 'es') return el.dataset.text; if (el._vt === undefined) el._vt = U.norm(el.textContent); return el.dataset.text + ' ' + el._vt; };
 
 	/* =================== Destinos: filtro por modalidad =================== */
 	var dest = U.qs('[data-bx-destinos]');
@@ -47,7 +49,7 @@
 			var openAll = toggleAll.dataset.state !== 'open';
 			items.forEach(function (it) { setOpen(it, openAll); });
 			toggleAll.dataset.state = openAll ? 'open' : '';
-			toggleAll.textContent = openAll ? 'Contraer todo' : 'Expandir todo';
+			toggleAll.textContent = U.t(openAll ? 'Contraer todo' : 'Expandir todo');
 		});
 		var q = '';
 		var applySearch = function () {
@@ -55,12 +57,12 @@
 			clear.hidden = !q;
 			var total = 0;
 			items.forEach(function (it) {
-				var hit = !q || it.dataset.text.indexOf(q) > -1;
+				var hit = !q || hay(it).indexOf(q) > -1;
 				it.hidden = !hit; if (hit) { total++; if (q) setOpen(it, true); }
 			});
 			sections.forEach(function (s) { s.hidden = !U.qsa('[data-item]:not([hidden])', s).length; });
 			status.hidden = !q;
-			status.textContent = !q ? '' : (total === 0 ? 'No encontramos coincidencias. Prueba con otra palabra o escríbenos desde Ayuda y contacto.' : total + ' resultado' + (total === 1 ? '' : 's') + ' para “' + search.value.trim() + '”.');
+			status.textContent = !q ? '' : (total === 0 ? U.t('No encontramos coincidencias. Prueba con otra palabra o escríbenos desde Ayuda y contacto.') : U.t(total === 1 ? '{n} resultado para “{q}”.' : '{n} resultados para “{q}”.').replace('{n}', total).replace('{q}', search.value.trim()));
 		};
 		search.addEventListener('input', applySearch);
 		clear.addEventListener('click', function () { search.value = ''; applySearch(); search.focus(); });
@@ -88,10 +90,10 @@
 			var q = U.norm(lsearch.value.trim()), n = 0;
 			lclear.hidden = !q;
 			docs.forEach(function (d) {
-				var ok = (cat === 'all' || d.dataset.cat === cat) && (!q || d.dataset.text.indexOf(q) > -1);
+				var ok = (cat === 'all' || d.dataset.cat === cat) && (!q || hay(d).indexOf(q) > -1);
 				d.hidden = !ok; if (ok) n++;
 			});
-			lstatus.textContent = n === 0 ? 'No encontramos documentos con esa búsqueda.' : n + ' documento' + (n === 1 ? '' : 's') + (q ? ' para “' + lsearch.value.trim() + '”' : '') + '.';
+			lstatus.textContent = n === 0 ? U.t('No encontramos documentos con esa búsqueda.') : (q ? U.t(n === 1 ? '{n} documento para “{q}”.' : '{n} documentos para “{q}”.').replace('{q}', lsearch.value.trim()) : U.t(n === 1 ? '{n} documento.' : '{n} documentos.')).replace('{n}', n);
 		};
 		cats.forEach(function (b) { b.addEventListener('click', function () { cat = b.dataset.cat; cats.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); filter(); }); });
 		lsearch.addEventListener('input', filter);

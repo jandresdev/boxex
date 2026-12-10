@@ -5,6 +5,9 @@
 defined( 'ABSPATH' ) || exit;
 get_header();
 bx_page_hero();
+if ( function_exists( 'bxi_notice' ) ) {
+	bxi_notice();
+}
 
 $facts = bx_lines( bx_text( 'quick_facts' ), 2 );
 $terms = get_terms( array( 'taxonomy' => 'bx_cond_cat', 'hide_empty' => true ) );

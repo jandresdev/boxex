@@ -4,7 +4,7 @@
 	var U = window.BXU;
 
 	/* ---------- Envío genérico ---------- */
-	var INTERNAL = ['action', 'form', 'bx_website', 'bx_t', 'consentimiento', 'confirmacion'];
+	var INTERNAL = ['action', 'form', 'lang', 'bx_website', 'bx_t', 'consentimiento', 'confirmacion'];
 
 	function bindForm(wrap) {
 		var form = wrap.querySelector('form[data-bx-form]');
@@ -26,7 +26,7 @@
 		var setSending = function (on) {
 			sending = on;
 			form.setAttribute('aria-busy', String(on));
-			if (btn) { btn.disabled = on; if (btnText) btnText.textContent = on ? 'Enviando…' : btn.dataset.label; }
+			if (btn) { btn.disabled = on; if (btnText) btnText.textContent = on ? U.t('Enviando…') : btn.dataset.label; }
 		};
 
 		form.addEventListener('submit', function (e) {
@@ -36,6 +36,7 @@
 			var fd = new FormData(form);
 			fd.append('action', 'bx_form');
 			fd.append('form', form.dataset.bxForm);
+			fd.append('lang', U.lang);
 			var lines = [];
 			fd.forEach(function (v, k) {
 				if (INTERNAL.indexOf(k) > -1 || typeof v !== 'string' || !v.trim()) return;
@@ -149,7 +150,7 @@
 			if (intro) intro.hidden = !!id;
 			if (hint) hint.hidden = !!id;
 			var t = tabs.filter(function (x) { return x.dataset.topic === id; })[0];
-			if (temaInput) temaInput.value = t ? t.dataset.label : '';
+			if (temaInput) temaInput.value = t ? (t.dataset.value || t.dataset.label) : ''; // el valor enviado va siempre en español
 			var sub = id && contact.querySelector('[data-topic-body="' + id + '"][data-form-topic]');
 			contact.querySelector('[data-form-parts]').hidden = !sub;
 			U.qsa('[data-form-parts] input, [data-form-parts] textarea, [data-form-parts] select, [data-form-parts] button', contact).forEach(function (el) {
@@ -164,7 +165,7 @@
 		if (wrap) wrap.dataset.intro = 'Hola, Boxex. Tengo una consulta.';
 		form.addEventListener('submit', function () {
 			var t = tabs.filter(function (x) { return x.dataset.topic === contact.dataset.current; })[0];
-			if (t && wrap) wrap.dataset.intro = 'Hola, Boxex. Tengo una consulta sobre: ' + t.dataset.label + '.';
+			if (t && wrap) wrap.dataset.intro = 'Hola, Boxex. Tengo una consulta sobre: ' + (t.dataset.value || t.dataset.label) + '.';
 			if (t && t.dataset.wa) wrap.dataset.wa = t.dataset.wa;
 		}, true);
 		form.addEventListener('bx:reset', function () { select(''); if (counter) counter.textContent = '0'; });

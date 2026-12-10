@@ -7,6 +7,7 @@ import * as maplibregl from '../vendor/maplibre/maplibre-gl.mjs';
 const STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
 const PIN_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="m7.5 4.27 9 5.15"/></svg>';
 
+const t = (s) => (window.BX && window.BX.i18n && Object.prototype.hasOwnProperty.call(window.BX.i18n, s) ? window.BX.i18n[s] : s);
 const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 const digits = (s) => String(s || '').replace(/\D/g, '');
 
@@ -54,7 +55,7 @@ function init(root) {
 		);
 		items.forEach((li, id) => { li.hidden = !state.visible.has(id); });
 		const n = state.visible.size;
-		$('[data-count]').textContent = `${n} ${n === 1 ? 'oficina' : 'oficinas'}`;
+		$('[data-count]').textContent = `${n} ${t(n === 1 ? 'oficina' : 'oficinas')}`;
 		$('[data-none]').hidden = n !== 0;
 		markers.forEach(({ root: r }, id) => { r.style.display = state.visible.has(id) ? '' : 'none'; });
 		if (state.selected && !state.visible.has(state.selected)) select(null);
@@ -70,17 +71,17 @@ function init(root) {
 
 	function fillCard(o) {
 		const set = (k, v) => { const el = card.querySelector(`[data-f="${k}"]`); if (el) el.textContent = v; };
-		set('country', o.country);
+		set('country', t(o.country));
 		set('city', o.city);
 		set('address', o.address);
 		const p = card.querySelector('[data-f="precision"]');
 		const exact = o.precision === 'exacta';
-		p.textContent = exact ? 'Ubicación exacta' : 'Ubicación aproximada';
+		p.textContent = t(exact ? 'Ubicación exacta' : 'Ubicación aproximada');
 		p.className = 'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium ' + (exact ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700');
 		const near = card.querySelector('[data-f="near"]');
 		if (state.user) {
 			near.hidden = false;
-			near.textContent = `A ${Math.round(haversine(state.user, o))} km de ti`;
+			near.textContent = t('A {n} km de ti').replace('{n}', Math.round(haversine(state.user, o)));
 		} else {
 			near.hidden = true;
 		}
@@ -127,7 +128,7 @@ function init(root) {
 	function failMap() {
 		mapFailed = true;
 		const t = $('[data-placeholder-text]');
-		if (t) t.textContent = 'No pudimos cargar el mapa. Usa la lista o los enlaces “Cómo llegar”.';
+		if (t) t.textContent = t('No pudimos cargar el mapa. Usa la lista o los enlaces “Cómo llegar”.');
 		const ph = $('[data-placeholder]');
 		if (ph) ph.hidden = false;
 	}
@@ -213,18 +214,18 @@ function init(root) {
 	const locBtn = $('[data-locate]');
 	const locTxt = $('[data-locate-text]');
 	locBtn.addEventListener('click', () => {
-		if (!navigator.geolocation) { locTxt.textContent = 'Ubicación no disponible'; return; }
+		if (!navigator.geolocation) { locTxt.textContent = t('Ubicación no disponible'); return; }
 		locBtn.disabled = true;
-		locTxt.textContent = 'Buscando…';
+		locTxt.textContent = t('Buscando…');
 		navigator.geolocation.getCurrentPosition(
 			(pos) => {
 				state.user = { lat: pos.coords.latitude, lng: pos.coords.longitude };
 				locBtn.disabled = false;
-				locTxt.textContent = 'Oficina más cercana';
+				locTxt.textContent = t('Oficina más cercana');
 				buildMap();
 				const el = document.createElement('div');
 				el.className = 'user-dot';
-				el.setAttribute('aria-label', 'Tu ubicación');
+				el.setAttribute('aria-label', t('Tu ubicación'));
 				if (userMarker) userMarker.remove();
 				if (map) userMarker = new maplibregl.Marker({ element: el }).setLngLat([state.user.lng, state.user.lat]).addTo(map);
 				const nearest = offices.reduce((a, b) => (haversine(state.user, a) <= haversine(state.user, b) ? a : b));
@@ -237,8 +238,8 @@ function init(root) {
 			},
 			() => {
 				locBtn.disabled = false;
-				locTxt.textContent = 'No pudimos ubicarte';
-				setTimeout(() => { locTxt.textContent = 'Oficina más cercana'; }, 3500);
+				locTxt.textContent = t('No pudimos ubicarte');
+				setTimeout(() => { locTxt.textContent = t('Oficina más cercana'); }, 3500);
 			},
 			{ enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
 		);

@@ -5,6 +5,9 @@
 defined( 'ABSPATH' ) || exit;
 get_header();
 bx_page_hero();
+if ( function_exists( 'bxi_notice' ) ) {
+	bxi_notice();
+}
 
 $email = bx_opt( 'email', 'info@boxexpress.com' );
 $wa    = preg_replace( '/\D/', '', bx_opt( 'whatsapp', '573176410982' ) );

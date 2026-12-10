@@ -81,7 +81,7 @@ $channel_of = static function ( $wa ) use ( $channels ) {
 				<legend class="mb-4 text-sm font-bold uppercase tracking-[0.14em] text-brand-gold">1 · ¿Sobre qué es tu consulta?</legend>
 				<div role="radiogroup" aria-label="Tema de la consulta" class="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
 					<?php foreach ( $topics as $t ) : ?>
-						<button type="button" role="radio" aria-checked="false" data-topic="<?php echo esc_attr( $t['id'] ); ?>" data-label="<?php echo esc_attr( $t['label'] ); ?>" data-wa="<?php echo esc_attr( $t['whatsapp'] ); ?>" class="group flex cursor-pointer flex-col items-start gap-1.5 rounded-2xl border border-brand-line bg-white p-3.5 text-left text-brand-blue transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-blue/40">
+						<button type="button" role="radio" aria-checked="false" data-topic="<?php echo esc_attr( $t['id'] ); ?>" data-label="<?php echo esc_attr( $t['label'] ); ?>" data-value="<?php echo esc_attr( $t['label'] ); ?>" data-wa="<?php echo esc_attr( $t['whatsapp'] ); ?>" class="group flex cursor-pointer flex-col items-start gap-1.5 rounded-2xl border border-brand-line bg-white p-3.5 text-left text-brand-blue transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-blue/40">
 							<?php echo bx_icon( $icons[ $t['id'] ] ?? 'circle-question-mark', 'size-5 text-brand-blue group-aria-checked:text-brand-gold' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 							<span class="text-[13px] font-semibold leading-[1.25]"><?php echo esc_html( $t['label'] ); ?></span>
 							<span class="text-[11px] leading-[1.35] text-brand-blue/55 group-aria-checked:text-white/70"><?php echo esc_html( $t['hint'] ); ?></span>

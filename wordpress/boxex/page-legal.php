@@ -5,6 +5,9 @@
 defined( 'ABSPATH' ) || exit;
 get_header();
 bx_page_hero();
+if ( function_exists( 'bxi_notice' ) ) {
+	bxi_notice();
+}
 
 $cats = array(
 	'postal'       => array( 'Normatividad postal', 'Leyes, resoluciones y reportes del servicio postal en Colombia.' ),

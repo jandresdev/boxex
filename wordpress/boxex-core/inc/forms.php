@@ -58,6 +58,15 @@ function bxc_forms_config() {
 }
 
 function bxc_form_json( $success, $message, $code = 200 ) {
+	// Mensajes al visitante en su idioma; los datos que llegan al equipo siguen en español.
+	$lang = isset( $GLOBALS['bxc_form_lang'] ) ? $GLOBALS['bxc_form_lang'] : 'es';
+	if ( 'es' !== $lang ) {
+		if ( preg_match( '/^Falta completar: (.+?)\.?$/u', (string) $message, $mm ) ) {
+			$message = bxi_t( 'Falta completar:', $lang ) . ' ' . bxi_t( $mm[1], $lang );
+		} else {
+			$message = bxi_t( (string) $message, $lang );
+		}
+	}
 	wp_send_json( array( 'success' => (bool) $success, 'message' => $message ), $code );
 }
 
@@ -68,7 +77,10 @@ function bxc_client_ip() {
 
 function bxc_handle_form() {
 	$config = bxc_forms_config();
-	$form   = isset( $_POST['form'] ) ? sanitize_key( wp_unslash( $_POST['form'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification -- formulario público, ver cabecera.
+	$form   = isset( $_POST['form'] ) ? sanitize_key( wp_unslash( $_POST['form'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
+	$lang   = isset( $_POST['lang'] ) ? sanitize_key( wp_unslash( $_POST['lang'] ) ) : 'es'; // phpcs:ignore WordPress.Security.NonceVerification
+	$lang   = isset( bxi_langs()[ $lang ] ) ? $lang : 'es';
+	$GLOBALS['bxc_form_lang'] = $lang; // formulario público: la verificación es por honeypot, tiempo y límite por IP.
 	if ( ! isset( $config[ $form ] ) ) {
 		bxc_form_json( false, 'Formulario no válido.', 400 );
 	}
@@ -92,7 +104,7 @@ function bxc_handle_form() {
 	set_transient( $key, $count + 1, 10 * MINUTE_IN_SECONDS );
 
 	// 3. Campos: todo lo que no es interno, saneado.
-	$skip = array( 'action', 'form', 'bx_website', 'bx_t', 'consentimiento', 'autorizacion', 'confirmacion' );
+	$skip = array( 'action', 'form', 'lang', 'bx_website', 'bx_t', 'consentimiento', 'autorizacion', 'confirmacion' );
 	$data = array();
 	// Los campos llegan como f[Etiqueta] (se conservan espacios y puntos). Si llega un envío antiguo
 	// con nombres planos, PHP ya cambió espacios y puntos por «_»: se restauran con las etiquetas conocidas.
@@ -123,6 +135,10 @@ function bxc_handle_form() {
 		if ( '' !== $v ) {
 			$data[ $k ] = $v;
 		}
+	}
+
+	if ( 'es' !== $lang ) {
+		$data['Idioma del visitante'] = bxi_langs()[ $lang ]['name']; // el resto de los datos llega siempre en español
 	}
 
 	// El consentimiento es obligatorio donde el formulario lo pide.

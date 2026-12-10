@@ -156,7 +156,7 @@ function bx_logo( $class = 'h-11 w-auto lg:h-12' ) {
  * @param array $h Datos de bx_hero_data() (se pueden sobrescribir).
  */
 function bx_hero( array $h ) {
-	$words = preg_split( '/\s+/', trim( (string) $h['title'] ) );
+	$words = function_exists( 'bxi_hero_words' ) ? bxi_hero_words( $h['title'] ) : preg_split( '/\s+/', trim( (string) $h['title'] ) );
 	$n     = count( $words );
 	$cls   = 'absolute inset-0 size-full object-cover object-[72%_center] lg:object-center';
 	echo '<section class="relative isolate overflow-hidden bg-[#04102e]"><div aria-hidden="true" class="hero-bg absolute inset-0 -z-10">';

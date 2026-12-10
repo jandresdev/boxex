@@ -99,6 +99,9 @@
 		reduced: reduced,
 		qs: function (s, c) { return (c || document).querySelector(s); },
 		qsa: function (s, c) { return [].slice.call((c || document).querySelectorAll(s)); },
+		lang: (window.BX && BX.lang) || 'es',
+		/* Traduce un texto que se dibuja en el navegador (el diccionario llega desde PHP en BX.i18n). */
+		t: function (s) { var d = (window.BX && BX.i18n) || {}; return Object.prototype.hasOwnProperty.call(d, s) ? d[s] : s; },
 		norm: function (s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
 	};
 })();

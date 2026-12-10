@@ -4,7 +4,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'BX_THEME_VERSION', '1.0.3' );
+define( 'BX_THEME_VERSION', '1.1.0' );
 
 require_once get_theme_file_path( 'inc/template-tags.php' );
 
@@ -64,8 +64,10 @@ add_action(
 			'BX',
 			array(
 				'ajax'  => admin_url( 'admin-ajax.php' ),
-				'home'  => home_url( '/' ),
+				'home'  => function_exists( 'bxi_url_for' ) ? bxi_url_for( bxi_lang(), '/' ) : home_url( '/' ),
 				'wa'    => function_exists( 'bx_whatsapp_url' ) ? bx_whatsapp_url() : '',
+				'lang'  => function_exists( 'bxi_lang' ) ? bxi_lang() : 'es',
+				'i18n'  => function_exists( 'bxi_js_dict' ) ? (object) bxi_js_dict( bxi_lang() ) : (object) array(),
 			)
 		);
 
@@ -119,13 +121,15 @@ add_action(
 remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
 remove_action( 'wp_print_styles', 'print_emoji_styles' );
 
-/** El sitio está en español de Colombia sin importar el idioma de WordPress. */
-add_filter(
-	'language_attributes',
-	static function ( $out ) {
-		return preg_replace( '/lang="[^"]*"/', 'lang="es-CO"', $out );
-	}
-);
+/** El idioma del documento lo fija el plugin (es-CO, en o zh-Hans); sin plugin, español de Colombia. */
+if ( ! function_exists( 'bxi_lang' ) ) {
+	add_filter(
+		'language_attributes',
+		static function ( $out ) {
+			return preg_replace( '/lang="[^"]*"/', 'lang="es-CO"', $out );
+		}
+	);
+}
 
 /** Título de pestaña por defecto: «Página | Boxex». */
 add_filter(

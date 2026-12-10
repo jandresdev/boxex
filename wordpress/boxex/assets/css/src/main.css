@@ -642,3 +642,18 @@ body.admin-bar { --stack-top: calc(8.5rem + 32px); }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .screen-reader-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- Idiomas: el selector se dibuja desde el plugin y el mandarín usa tipografías CJK del sistema ---- */
+@source "../../../../boxex-core/inc/i18n.php";
+
+html:lang(zh-Hans) body,
+html:lang(zh-Hans) button,
+html:lang(zh-Hans) input,
+html:lang(zh-Hans) select,
+html:lang(zh-Hans) textarea {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "WenQuanYi Micro Hei", Arial, sans-serif;
+}
+/* El interletrado negativo de los titulares está pensado para letras latinas. */
+html:lang(zh-Hans) * { letter-spacing: normal !important; }
+html:lang(zh-Hans) body { line-height: 1.75; }
+html:lang(en) h1, html:lang(en) h2 { text-wrap: balance; }

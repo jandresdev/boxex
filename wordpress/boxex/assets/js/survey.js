@@ -12,7 +12,7 @@
 	var nextText = next.querySelector('[data-submit-text]');
 	var nextIcon = next.querySelector('[data-submit-icon]');
 	var err = form.querySelector('[data-error]');
-	var RATING = { 1: 'Muy mala', 2: 'Mala', 3: 'Regular', 4: 'Buena', 5: 'Excelente' };
+	var RATING = { 1: U.t('Muy mala'), 2: U.t('Mala'), 3: ( U.lang === 'es' ? 'Regular' : U.t('Fair') ), 4: U.t('Buena'), 5: U.t('Excelente') };
 	var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 	var OFFICES = {};
 	U.qsa('[data-offices]', form).forEach(function (el) { OFFICES[el.dataset.offices] = el; });
@@ -101,7 +101,7 @@
 		form.querySelector('[data-bar]').setAttribute('aria-valuenow', String(i + 1));
 		back.disabled = i === 0;
 		next.disabled = !ok;
-		next.dataset.label = last ? 'Enviar mi calificación' : 'Siguiente';
+		next.dataset.label = last ? U.t('Enviar mi calificación') : U.t('Siguiente');
 		if (!next.getAttribute('aria-busy')) nextText.textContent = next.dataset.label;
 		nextIcon.innerHTML = last ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>' : nextIcon.innerHTML;
 	};
@@ -168,7 +168,7 @@
 	// El envío real solo ocurre en la última pregunta y con datos válidos.
 	form.addEventListener('submit', function (e) {
 		if (i < total - 1) { e.preventDefault(); e.stopImmediatePropagation(); if (isValid(stepId())) go(i + 1); return; }
-		if (!isValid(stepId())) { e.preventDefault(); e.stopImmediatePropagation(); err.hidden = false; err.textContent = 'Completa esta pregunta para continuar.'; return; }
+		if (!isValid(stepId())) { e.preventDefault(); e.stopImmediatePropagation(); err.hidden = false; err.textContent = U.t('Completa esta pregunta para continuar.'); return; }
 		var host = form.querySelector('[data-hidden-fields]');
 		host.innerHTML = '';
 		var p = payload();

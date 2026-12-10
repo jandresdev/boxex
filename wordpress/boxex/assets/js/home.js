@@ -71,7 +71,7 @@
 					slides.forEach(function (s, n) {
 						var b = document.createElement('button');
 						b.type = 'button';
-						b.setAttribute('aria-label', 'Ir a la diapositiva ' + (n + 1) + ' de ' + total);
+						b.setAttribute('aria-label', window.BXU.t('Ir a la diapositiva {n} de {t}').replace('{n}', n + 1).replace('{t}', total));
 						b.className = 'size-2.5 cursor-pointer rounded-full bg-white/50 transition-all hover:bg-white/80 aria-[current=true]:w-6 aria-[current=true]:bg-brand-gold';
 						b.addEventListener('click', function () { show(n); });
 						dotsHost.appendChild(b); dots.push(b);
