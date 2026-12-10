@@ -94,7 +94,20 @@ function bxc_handle_form() {
 	// 3. Campos: todo lo que no es interno, saneado.
 	$skip = array( 'action', 'form', 'bx_website', 'bx_t', 'consentimiento', 'autorizacion', 'confirmacion' );
 	$data = array();
-	foreach ( $_POST as $k => $v ) { // phpcs:ignore WordPress.Security.NonceVerification
+	// Los campos llegan como f[Etiqueta] (se conservan espacios y puntos). Si llega un envío antiguo
+	// con nombres planos, PHP ya cambió espacios y puntos por «_»: se restauran con las etiquetas conocidas.
+	$src = ( isset( $_POST['f'] ) && is_array( $_POST['f'] ) ) ? $_POST['f'] : null; // phpcs:ignore WordPress.Security.NonceVerification, WordPress.Security.ValidatedSanitizedInput
+	if ( null === $src ) {
+		$src    = array();
+		$mangle = array();
+		foreach ( (array) $cfg['required'] as $label ) {
+			$mangle[ preg_replace( '/[ .]/', '_', $label ) ] = $label;
+		}
+		foreach ( $_POST as $pk => $pv ) { // phpcs:ignore WordPress.Security.NonceVerification
+			$src[ $mangle[ $pk ] ?? ( in_array( $pk, $skip, true ) ? $pk : str_replace( '_', ' ', (string) $pk ) ) ] = $pv;
+		}
+	}
+	foreach ( $src as $k => $v ) {
 		$k = sanitize_text_field( wp_unslash( (string) $k ) );
 		if ( in_array( $k, $skip, true ) || strlen( $k ) > 80 ) {
 			continue;

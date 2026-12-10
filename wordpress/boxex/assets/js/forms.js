@@ -42,7 +42,16 @@
 				lines.push(k + ': ' + v.trim());
 			});
 			setSending(true);
-			fetch(BX.ajax, { method: 'POST', body: fd, credentials: 'same-origin' })
+			// PHP convierte espacios y puntos de los nombres de campo en «_»; por eso los campos
+			// con etiqueta legible viajan como f[Etiqueta] (las claves interiores se conservan tal cual).
+			var counts = {};
+			fd.forEach(function (v, k) { counts[k] = (counts[k] || 0) + 1; });
+			var out = new FormData();
+			fd.forEach(function (v, k) {
+				if (INTERNAL.indexOf(k) > -1 || k === 'autorizacion') { out.append(k, v); return; }
+				out.append('f[' + k + ']' + (counts[k] > 1 ? '[]' : ''), v);
+			});
+			fetch(BX.ajax, { method: 'POST', body: out, credentials: 'same-origin' })
 				.then(function (r) { return r.json().catch(function () { return { success: false, message: 'Respuesta no válida.' }; }); })
 				.then(function (res) {
 					setSending(false);
