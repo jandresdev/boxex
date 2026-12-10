@@ -432,7 +432,7 @@ function bxi_switcher( $variant = 'bar' ) {
 	$cur  = bxi_lang();
 	$path = bxi_current_path();
 	$cls  = array(
-		'bar'  => array( 'wrap' => 'flex shrink-0 items-center gap-1 border-l border-white/25 pl-3', 'a' => 'rounded px-1.5 py-0.5 font-medium hover:underline', 'on' => 'bg-white/15 text-white', 'off' => 'text-white/80' ),
+		'bar'  => array( 'wrap' => 'ml-3 flex h-5 shrink-0 items-center gap-1.5 border-l border-white/30 pl-6', 'a' => 'rounded-md px-3 py-1 font-medium hover:underline', 'on' => 'bg-white/15 text-white', 'off' => 'text-white/80' ),
 		'menu' => array( 'wrap' => 'mb-4 flex items-center gap-2', 'a' => 'rounded-full border border-brand-line px-3.5 py-1.5 text-sm font-medium', 'on' => 'border-brand-blue bg-brand-blue text-white', 'off' => 'text-brand-blue hover:bg-brand-pale' ),
 	);
 	$c    = $cls[ 'menu' === $variant ? 'menu' : 'bar' ];
