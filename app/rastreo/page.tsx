@@ -61,7 +61,7 @@ export default function RastreoPage() {
             equipo puede orientarte si necesitas ayuda.
           </p>
           <Button asChild variant="outline" className="mb-4 cursor-pointer">
-            <a href="https://clientes.boxexpress.com/app/">Entrar a mi casillero</a>
+            <a href="https://clientes.boxexpress.com/">Entrar a mi casillero</a>
           </Button>
           <Link href="/ayuda#contacto" className="block text-sm font-semibold text-brand-blue underline">
             Contactar al equipo

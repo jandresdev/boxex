@@ -18,7 +18,7 @@ bx_page_hero();
 	<aside class="rounded-xl border border-brand-line p-8">
 		<h2 class="mb-3 text-lg font-semibold text-brand-blue">¿No encuentras tu guía?</h2>
 		<p class="mb-5 text-sm text-brand-blue/70">Revisa la confirmación de tu envío o accede a tu casillero. El equipo puede orientarte si necesitas ayuda.</p>
-		<?php bx_btn( 'Entrar a mi casillero', 'https://clientes.boxexpress.com/app/', 'outline', false, 'mb-4' ); ?>
+		<?php bx_btn( 'Entrar a mi casillero', 'https://clientes.boxexpress.com/', 'outline', false, 'mb-4' ); ?>
 		<a href="<?php echo esc_url( bx_url( '/ayuda#contacto' ) ); ?>" class="block text-sm font-semibold text-brand-blue underline">Contactar al equipo</a>
 	</aside>
 </section>
