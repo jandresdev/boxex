@@ -71,7 +71,7 @@ $wa      = preg_replace( '/\D/', '', bx_opt( 'whatsapp', '573176410982' ) );
 	<ul class="grid gap-5 sm:grid-cols-3">
 		<?php foreach ( $colombia as $i => $c ) : ?>
 			<?php bx_reveal( $i * 80, '', 'li' ); ?>
-				<div class="flex h-40 items-center justify-center rounded-2xl border border-brand-line bg-white p-6 shadow-[0_15px_40px_rgba(1,22,137,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_25px_55px_rgba(1,22,137,0.12)]"><img src="<?php echo esc_url( bxc_media_url( 'img/pagos/' . $c[1] ) ); ?>" alt="<?php echo esc_attr( $c[0] ); ?>" width="<?php echo (int) $c[2]; ?>" height="<?php echo (int) $c[3]; ?>" loading="lazy" class="max-h-24 w-auto max-w-[80%] object-contain"></div>
+				<div class="flex h-40 items-center justify-center rounded-2xl border border-brand-line bg-white p-6 shadow-[0_15px_40px_rgba(1,22,137,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_25px_55px_rgba(1,22,137,0.12)]"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/pagos/' . $c[1] ) ); ?>" alt="<?php echo esc_attr( $c[0] ); ?>" width="<?php echo (int) $c[2]; ?>" height="<?php echo (int) $c[3]; ?>" loading="lazy" class="max-h-24 w-auto max-w-[80%] object-contain"></div>
 			<?php bx_reveal_end( 'li' ); ?>
 		<?php endforeach; ?>
 	</ul>

@@ -1,0 +1,5 @@
+50a225560a34a5e878b8fce659bb35eadd239ce81da8c35fba5d453aa9f0df59  boxex-core-1.0.1.zip
+c85f3b2dd11e40f6a1b5024d205f7135b8d1da2dcca4265cc75c676b5c644f7c  boxex-medios-img-1.0.1.zip
+6006643de0231a6481a5e21ebdd0abd4cbc5622316242b5fdb445f43c686b50b  boxex-medios-pdf-1.0.1.zip
+f99c1a6963f9ce0e540a3d3e208ab95ff2a4bab5f55f6921c2319ac324db647c  boxex-medios-video-1.0.1.zip
+4b5ec5d123aa169c381254ba02c4e6334ed8128c59fa262da8d1ac704e65abe9  boxex-theme-1.0.1.zip
