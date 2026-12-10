@@ -6,8 +6,8 @@ defined( 'ABSPATH' ) || exit;
 get_header();
 bx_page_hero();
 
-$register = 'https://clientes.boxexpress.com/register';
-$login    = 'https://clientes.boxexpress.com/app/';
+$register = 'https://clientes.boxexpress.com/';
+$login    = 'https://clientes.boxexpress.com/';
 $wa       = 'https://wa.me/573186609888?text=' . rawurlencode( 'Hola Boxex, quiero información sobre el casillero virtual' );
 $benefits = bx_lines( bx_text( 'benefits' ), 2 );
 $libra    = bx_lines( bx_text( 'rates_libra' ), 2 );

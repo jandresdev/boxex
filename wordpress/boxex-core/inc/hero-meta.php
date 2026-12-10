@@ -9,8 +9,8 @@ defined( 'ABSPATH' ) || exit;
  * flush: la sección siguiente es de ancho completo (sin separador blanco).
  */
 function bxc_page_defaults() {
-	$reg = bx_defaults( 'home' )['CASILLERO_REGISTER_URL'] ?? 'https://clientes.boxexpress.com/register';
-	$log = bx_defaults( 'home' )['CASILLERO_LOGIN_URL'] ?? 'https://clientes.boxexpress.com/app/';
+	$reg = bx_defaults( 'home' )['CASILLERO_REGISTER_URL'] ?? 'https://clientes.boxexpress.com/';
+	$log = bx_defaults( 'home' )['CASILLERO_LOGIN_URL'] ?? 'https://clientes.boxexpress.com/';
 	return array(
 		'servicios'        => array( 'title' => 'Servicios', 'img' => 'heroes/servicios.webp', 'kicker' => 'Servicios', 'h1' => '¿Qué quieres hacer llegar?', 'desc' => 'Elige la solución para tu paquete, tus compras o tu negocio.', 'a1' => array( 'Cotizar mi envío', '/cotizar' ), 'a2' => array( 'Rastrear envío', '/rastreo' ), 'hl' => '', 'flush' => 0 ),
 		'mi-casillero'     => array( 'title' => 'Casillero virtual', 'img' => 'heroes/mi-casillero.webp', 'kicker' => 'Casillero virtual', 'h1' => 'Compra en Estados Unidos. Recibe en Colombia.', 'desc' => 'Tu casillero virtual Boxex conecta tus compras con Colombia de forma fácil, segura y acompañada de principio a fin.', 'a1' => array( 'Crear casillero gratis', $reg ), 'a2' => array( 'Entrar a mi casillero', $log ), 'hl' => "Registro gratuito\nIDBOX personal\nAsesoría directa", 'flush' => 0 ),

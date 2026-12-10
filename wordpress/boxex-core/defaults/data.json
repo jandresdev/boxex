@@ -222,8 +222,8 @@
   },
   "WHATSAPP_NUMBER": "573176410982",
   "WHATSAPP_URL": "https://wa.me/573176410982",
-  "CASILLERO_REGISTER_URL": "https://clientes.boxexpress.com/register",
-  "CASILLERO_LOGIN_URL": "https://clientes.boxexpress.com/app/",
+  "CASILLERO_REGISTER_URL": "https://clientes.boxexpress.com/",
+  "CASILLERO_LOGIN_URL": "https://clientes.boxexpress.com/",
   "CASILLERO_WHATSAPP_URL": "https://wa.me/573186609888?text=Hola%20Boxex%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20casillero%20virtual",
   "casilleroRates": {
    "libraALibra": [
@@ -1292,7 +1292,7 @@
     "actions": [
      {
       "label": "Abrir el mío",
-      "href": "https://clientes.boxexpress.com/register"
+      "href": "https://clientes.boxexpress.com/"
      },
      {
       "label": "WhatsApp +57 318 660 9888",

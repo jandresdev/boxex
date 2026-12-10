@@ -240,6 +240,25 @@ function bxi_prefix_url( $url, $lang ) {
 }
 
 /** Procesa el HTML completo: traduce textos y atributos y añade el prefijo a los enlaces. */
+/**
+ * Todo enlace al casillero apunta a la raíz del portal de clientes, sin /register ni /app.
+ * Cubre también las direcciones guardadas en la base de datos por versiones anteriores.
+ */
+function bxc_fix_casillero_html( $html ) {
+	return preg_replace( '#https://clientes\.boxexpress\.com/(?:register|app)/?(?=["\'\s?\#<])#i', 'https://clientes.boxexpress.com/', $html );
+}
+
+add_action(
+	'template_redirect',
+	static function () {
+		if ( is_feed() || is_robots() || wp_doing_ajax() ) {
+			return;
+		}
+		ob_start( 'bxc_fix_casillero_html' );
+	},
+	-1
+);
+
 function bxi_buffer( $html ) {
 	$lang = bxi_lang();
 	if ( 'es' === $lang || '' === $html || false === stripos( $html, '<html' ) ) {
