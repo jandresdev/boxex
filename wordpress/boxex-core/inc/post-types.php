@@ -177,6 +177,8 @@ bxc_add_metabox(
 	array( 'bx_slide' ),
 	array(
 		array( 'key' => 'kind', 'label' => 'Tipo', 'type' => 'select', 'options' => array( 'campaign' => 'Campaña (imagen + texto)' ), 'help' => 'La imagen de fondo es la «Imagen destacada». Medidas recomendadas: 2560 × 1440 px.' ),
+		array( 'key' => 'video', 'label' => 'Video de fondo (opcional)', 'type' => 'video', 'help' => 'MP4 sin audio, 1920 × 1080 px, ≈ 10 s. Si lo eliges, se reproduce en bucle sobre la imagen de fondo (que queda como portada mientras carga).' ),
+		array( 'key' => 'video_url', 'label' => 'Video por enlace (opcional)', 'type' => 'url', 'help' => 'Enlace directo a un .mp4 o .webm. Tiene prioridad sobre el video subido.' ),
 		array( 'key' => 'until', 'label' => 'Vigente hasta', 'type' => 'date', 'help' => 'Pasada esta fecha la diapositiva se oculta sola. Si ya no queda ninguna vigente se muestra el video de marca.' ),
 		array( 'key' => 'duration', 'label' => 'Duración (segundos)', 'type' => 'number', 'default' => '7' ),
 		array( 'key' => 'objectpos', 'label' => 'Posición de la imagen en celular', 'type' => 'text', 'default' => '85% center', 'help' => 'Ej.: «85% center» mantiene visible el lado derecho.' ),

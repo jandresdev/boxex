@@ -45,7 +45,8 @@ function bxc_settings_schema() {
 				$img( 'journey_image', 'Ilustración «De tus manos. A su puerta.»', '1200 × 900 px (4:3).' ),
 				$img( 'casillero_image', 'Casillero virtual: imagen principal', '900 × 1125 px (4:5).' ),
 				$img( 'home_poster', 'Inicio: portada del video', '1920 × 1080 px. Se muestra mientras carga el video y cuando no hay campañas vigentes.' ),
-				array( 'key' => 'home_video', 'label' => 'Inicio: video de marca (MP4)', 'type' => 'file', 'help' => 'MP4 H.264, 1920 × 1080 px, 24 fps, ≈ 10 s, sin audio, máx. 8 MB.' ),
+				array( 'key' => 'home_video', 'label' => 'Inicio: video de marca (MP4)', 'type' => 'video', 'help' => 'Pulsa «Elegir o subir video», arrastra el MP4 y confirma. Recomendado: MP4 H.264, 1920 × 1080 px, ≈ 10 s, sin audio, menos de 8 MB (pesa poco = carga rápido).' ),
+				array( 'key' => 'home_video_url', 'label' => 'Inicio: video por enlace (opcional)', 'type' => 'url', 'help' => 'Si el video es muy pesado para subirlo, pega aquí el enlace directo a un archivo .mp4 o .webm (por ejemplo, de tu CDN). Si lo llenas, se usa este enlace en lugar del video subido.' ),
 			),
 		),
 		'acceso'      => array(
@@ -82,6 +83,8 @@ function bxc_settings_schema() {
 				array( 'key' => 'home_cta1_url', 'label' => 'Botón principal: enlace', 'type' => 'text', 'default' => '/cotizar' ),
 				array( 'key' => 'home_cta2_label', 'label' => 'Botón secundario: texto', 'type' => 'text', 'default' => 'Crear casillero' ),
 				array( 'key' => 'home_cta2_url', 'label' => 'Botón secundario: enlace', 'type' => 'text', 'default' => 'https://clientes.boxexpress.com/' ),
+				array( 'key' => 'home_cta3_label', 'label' => 'Tercer botón: texto', 'type' => 'text', 'default' => 'Rastrear mi envío', 'help' => 'Déjalo vacío para ocultar el botón.' ),
+				array( 'key' => 'home_cta3_url', 'label' => 'Tercer botón: enlace', 'type' => 'text', 'default' => '/rastreo' ),
 				array( 'key' => 'journey_steps', 'label' => 'Recorrido «De tus manos. A su puerta.»', 'type' => 'textarea', 'rows' => 6, 'help' => 'Una línea por paso: Título|Texto. La ilustración se cambia en «Marca e imágenes».' ),
 				array( 'key' => 'home_stats', 'label' => 'Cifras', 'type' => 'textarea', 'rows' => 3, 'default' => "40+|años conectando lo que importa\n11|destinos en Latinoamérica", 'help' => 'Una línea por cifra: Valor|Texto.' ),
 			),

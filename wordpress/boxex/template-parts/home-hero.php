@@ -24,7 +24,10 @@ $slides = array_values(
 	)
 );
 
-$video   = (string) wp_get_attachment_url( (int) bx_opt( 'home_video' ) );
+$video   = trim( (string) bx_opt( 'home_video_url' ) );
+if ( ! $video ) {
+	$video = (string) wp_get_attachment_url( (int) bx_opt( 'home_video' ) );
+}
 if ( ! $video ) {
 	$video = bxc_media_url( 'video/hero-video.mp4' );
 }
@@ -57,8 +60,21 @@ $brand_i = $total; // el video de marca va al final y solo entra en rotación si
 				<div aria-hidden="true" class="absolute inset-0 bg-[#0a0524]"></div>
 				<div class="absolute inset-x-0 top-0 h-[56%] lg:inset-0 lg:h-full">
 					<?php
+					$vid = trim( (string) $g( 'video_url' ) );
+					if ( ! $vid && $g( 'video' ) ) {
+						$vid = (string) wp_get_attachment_url( (int) $g( 'video' ) );
+					}
 					if ( $img ) {
 						echo wp_get_attachment_image( $img, 'full', false, array( 'alt' => $alt, 'sizes' => '100vw', 'class' => 'absolute inset-0 size-full object-cover lg:[object-position:center]', 'style' => 'object-position:' . esc_attr( $g( 'objectpos', '85% center' ) ), 'loading' => 0 === $i ? 'eager' : 'lazy', 'fetchpriority' => 0 === $i ? 'high' : 'low', 'data-op' => $g( 'objectpos', '85% center' ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput
+					}
+					if ( $vid ) {
+						$vposter = $img ? (string) wp_get_attachment_image_url( $img, 'full' ) : '';
+						printf(
+							'<video muted loop playsinline preload="none" data-slide-video data-src="%1$s"%2$s aria-hidden="true" class="absolute inset-0 size-full object-cover lg:[object-position:center]" style="object-position:%3$s"></video>',
+							esc_url( $vid ),
+							$vposter ? ' poster="' . esc_url( $vposter ) . '"' : '', // phpcs:ignore WordPress.Security.EscapeOutput
+							esc_attr( $g( 'objectpos', '85% center' ) )
+						);
 					}
 					?>
 				</div>
@@ -129,6 +145,7 @@ $brand_i = $total; // el video de marca va al final y solo entra en rotación si
 					<div style="--d:0.45s" class="hero-fade flex flex-wrap gap-3">
 						<?php bx_btn( bx_text( 'home_cta1_label' ), bx_text( 'home_cta1_url' ), 'gold', true ); ?>
 						<?php bx_btn( bx_text( 'home_cta2_label' ), bx_text( 'home_cta2_url' ), 'outline-light' ); ?>
+						<?php if ( trim( bx_text( 'home_cta3_label' ) ) && trim( bx_text( 'home_cta3_url' ) ) ) { bx_btn( bx_text( 'home_cta3_label' ), bx_text( 'home_cta3_url' ), 'outline-light' ); } ?>
 					</div>
 					<div style="--d:0.6s" class="hero-fade mt-9 flex items-center gap-3">
 						<?php foreach ( $stats as $n => $s ) : ?>

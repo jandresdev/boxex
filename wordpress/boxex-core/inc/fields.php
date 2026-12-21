@@ -26,6 +26,7 @@ function bxc_render_field( array $f, $value, $name ) {
 			printf( '<label><input type="checkbox" id="%1$s" name="%2$s" value="1"%3$s> %4$s</label>', esc_attr( $id ), esc_attr( $name ), checked( ! empty( $value ), true, false ), esc_html( $f['checkbox_label'] ?? '' ) );
 			break;
 		case 'image':
+		case 'video':
 		case 'file':
 			$att_id = (int) $value;
 			$is_img = 'image' === $type;
@@ -38,7 +39,7 @@ function bxc_render_field( array $f, $value, $name ) {
 				esc_attr( $name ),
 				$att_id, // phpcs:ignore
 				$is_img ? $thumb : ( $fname ? '<code>' . esc_html( $fname ) . '</code>' : '' ), // phpcs:ignore
-				esc_html( $is_img ? __( 'Elegir imagen', 'boxex-core' ) : __( 'Elegir archivo', 'boxex-core' ) ),
+				esc_html( $is_img ? __( 'Elegir imagen', 'boxex-core' ) : ( 'video' === $type ? __( 'Elegir o subir video', 'boxex-core' ) : __( 'Elegir archivo', 'boxex-core' ) ) ),
 				$att_id ? '' : ' style="display:none"',
 				esc_html__( 'Quitar', 'boxex-core' )
 			);
@@ -71,6 +72,7 @@ function bxc_sanitize_field( array $f, $raw ) {
 		case 'checkbox':
 			return $raw ? '1' : '';
 		case 'image':
+		case 'video':
 		case 'file':
 			$id = absint( $raw );
 			return ( $id && 'attachment' === get_post_type( $id ) ) ? $id : '';

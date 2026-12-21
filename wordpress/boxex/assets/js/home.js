@@ -42,6 +42,17 @@
 				if (!U.reduced) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
 			} else { video.pause(); }
 		};
+		/* Videos de fondo de las campañas: solo suena (se mueve) el de la diapositiva activa. */
+		var slideVideos = U.qsa('[data-slide-video]', root);
+		var playSlideVideos = function (active) {
+			slideVideos.forEach(function (v) {
+				var on = active && active.contains(v) && !U.reduced;
+				if (on) {
+					if (!v.getAttribute('src') && v.dataset.src) v.setAttribute('src', v.dataset.src);
+					var p = v.play(); if (p && p.catch) p.catch(function () {});
+				} else { v.pause(); }
+			});
+		};
 		var dots = [];
 		var show = function (i) {
 			index = ((i % total) + total) % total;
@@ -54,6 +65,7 @@
 				if (isBrand) copy.removeAttribute('inert'); else copy.setAttribute('inert', '');
 			}
 			playVideo(isBrand);
+			playSlideVideos(slides[index]);
 			dots.forEach(function (d, n) { d.setAttribute('aria-current', String(n === index)); });
 			schedule();
 		};

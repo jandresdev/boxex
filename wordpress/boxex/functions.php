@@ -4,7 +4,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'BX_THEME_VERSION', '1.1.2' );
+define( 'BX_THEME_VERSION', '1.1.3' );
 
 require_once get_theme_file_path( 'inc/template-tags.php' );
 

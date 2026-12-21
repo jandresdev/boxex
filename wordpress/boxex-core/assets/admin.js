@@ -4,11 +4,12 @@
 	$(document).on('click', '.bxc-media .bxc-pick', function (e) {
 		e.preventDefault();
 		var $box = $(this).closest('.bxc-media');
-		var isImage = $box.data('type') === 'image';
+		var kind = $box.data('type');
+		var isImage = kind === 'image';
 		var frame = wp.media({
-			title: isImage ? 'Elegir imagen' : 'Elegir archivo',
+			title: isImage ? 'Elegir imagen' : (kind === 'video' ? 'Elegir o subir video' : 'Elegir archivo'),
 			button: { text: 'Usar este archivo' },
-			library: isImage ? { type: 'image' } : {},
+			library: isImage ? { type: 'image' } : (kind === 'video' ? { type: 'video' } : {}),
 			multiple: false
 		});
 		frame.on('select', function () {
