@@ -106,6 +106,17 @@ function bxc_settings_schema() {
 				array( 'key' => 'quick_facts', 'label' => 'Límites del envío (página Condiciones)', 'type' => 'textarea', 'rows' => 6, 'help' => 'Una línea por dato: Valor|Descripción|Nota.' ),
 			),
 		),
+		'cotizador'   => array(
+			'title'  => 'Cotizador',
+			'fields' => array(
+				array( 'key' => 'quote_enabled', 'label' => 'Cotizador en línea', 'type' => 'checkbox', 'checkbox_label' => 'Mostrar el precio automático en la página Cotizar', 'help' => 'Actívalo solo después de comparar varias cotizaciones con el sistema oficial. El usuario y la clave se configuran en el servidor, no aquí.' ),
+				array( 'key' => 'quote_currency', 'label' => 'Moneda', 'type' => 'text', 'default' => 'USD', 'help' => 'Código de 3 letras de los precios y del valor declarado. Confírmalo con ControlBox.' ),
+				array( 'key' => 'quote_divisor', 'label' => 'Divisor de volumen', 'type' => 'number', 'help' => 'Se envía volumen = largo × ancho × alto ÷ este número. Déjalo vacío mientras ControlBox no confirme la fórmula (se envía 0).' ),
+				array( 'key' => 'quote_discounts', 'label' => 'Descuentos', 'type' => 'checkbox', 'checkbox_label' => 'Aplicar descuentos generales (caldescuento)' ),
+				array( 'key' => 'quote_promos', 'label' => 'Promociones', 'type' => 'checkbox', 'checkbox_label' => 'Aplicar promociones de la tarifa' ),
+				array( 'key' => 'quote_note', 'label' => 'Aviso bajo el precio', 'type' => 'textarea', 'rows' => 3, 'default' => 'Precio estimado. El valor final se confirma al verificar el peso y las medidas en bodega. Impuestos y seguro pueden no estar incluidos.' ),
+			),
+		),
 		'pie'         => array(
 			'title'  => 'Pie de página',
 			'fields' => array(
@@ -197,7 +208,9 @@ function bxc_render_settings_page() {
 	}
 	echo '</tbody></table>';
 	submit_button( 'Guardar cambios' );
-	echo '</form></div>';
+	echo '</form>';
+	do_action( 'bxc_settings_after_' . $tab );
+	echo '</div>';
 }
 
 function bxc_handle_save_settings() {

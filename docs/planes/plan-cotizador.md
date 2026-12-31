@@ -1,6 +1,6 @@
 # Plan: cotizador en línea en la página Cotizar de Boxex
 
-Estado: **pendiente de autorización**. No se ha modificado el sitio.
+Estado: **opción A autorizada**. Fases 1 y 2 construidas en la versión 1.2.0 y probadas contra un simulador; fases 0, 3 y 4 pendientes (ver `activar-cotizador.md`).
 
 ## 1. Contexto y supuestos validados
 

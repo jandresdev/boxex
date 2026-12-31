@@ -54,5 +54,20 @@
 "Despacho Nacional Coordinadora",
 "Cambio de Dirección",
 "En Ruta De Entrega",
-"Entregada Coordinadora"
+"Entregada Coordinadora",
+"Calculando…",
+"Peso a cobrar: {p}",
+"Flete",
+"Impuesto",
+"Seguro",
+"REGULAR",
+"Elige la ciudad de destino de la lista.",
+"Escribe el peso en libras, mayor que cero.",
+"El peso máximo por envío es de 110 libras.",
+"Escribe las tres medidas en pulgadas o deja las tres vacías.",
+"Ningún lado puede superar 59 pulgadas y la suma de las tres no puede pasar de 118.",
+"Escribe el valor declarado solo con números.",
+"El valor declarado máximo por envío es de USD 2.000.",
+"No tenemos una tarifa automática para este envío. Escríbenos por WhatsApp y te cotizamos.",
+"No pudimos calcular el precio en este momento. Inténtalo de nuevo o escríbenos por WhatsApp."
 ]

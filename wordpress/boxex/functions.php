@@ -4,7 +4,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'BX_THEME_VERSION', '1.1.3' );
+define( 'BX_THEME_VERSION', '1.2.0' );
 
 require_once get_theme_file_path( 'inc/template-tags.php' );
 
@@ -86,6 +86,9 @@ add_action(
 		}
 		if ( $page( 'encuesta' ) ) {
 			$add( 'bx-survey', 'survey.js', array( 'bx-forms' ) );
+		}
+		if ( $page( 'cotizar' ) && function_exists( 'bxc_quote_ready' ) && bxc_quote_ready() ) {
+			$add( 'bx-quote', 'quote.js', array( 'bx-core' ) );
 		}
 		if ( $page( 'rastreo' ) ) {
 			$add( 'bx-tracking', 'tracking.js', array( 'bx-core' ) );

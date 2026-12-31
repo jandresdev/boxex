@@ -1,6 +1,6 @@
 <?php
 /**
- * Cotizar: prepara un mensaje de WhatsApp con los datos del envío.
+ * Cotizar: precio en línea (si el cotizador está activo) y solicitud por WhatsApp para lo demás.
  */
 defined( 'ABSPATH' ) || exit;
 get_header();
@@ -11,8 +11,51 @@ $sel      = isset( $_GET['servicio'] ) ? sanitize_title( wp_unslash( $_GET['serv
 $sel_srv  = $slugmap[ $sel ] ?? $services[0];
 $sel_dest = isset( $_GET['destino'] ) ? sanitize_title( wp_unslash( $_GET['destino'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
 $input    = 'mt-2 block w-full rounded-md border border-brand-line bg-white/80 px-3 py-3 text-[15px] text-brand-blue placeholder:text-brand-blue/40 backdrop-blur focus:border-brand-blue focus:outline-none';
-?>
+$quoter   = function_exists( 'bxc_quote_ready' ) && bxc_quote_ready();
+if ( $quoter ) :
+	$qin = 'mt-2 block w-full rounded-md border border-brand-line bg-white px-3 py-3 text-[15px] text-brand-blue placeholder:text-brand-blue/40 focus:border-brand-blue focus:outline-none';
+	$cur = bxc_quote_currency();
+	?>
+<section class="mx-auto max-w-6xl px-6 pb-14">
+	<form data-bx-cotizador novalidate class="rounded-2xl border border-brand-line bg-brand-pale p-7 sm:p-9">
+		<h2 class="text-xl font-semibold text-brand-blue">Calcula tu envío a Colombia</h2>
+		<p class="mb-6 mt-1 text-sm text-brand-blue/70">Casillero virtual: desde Estados Unidos hasta tu ciudad.</p>
+		<div class="grid gap-5 sm:grid-cols-2">
+			<label class="text-sm font-semibold text-brand-blue">Ciudad de destino
+				<input name="city_name" list="bx-ciudades" autocomplete="off" required placeholder="Escribe y elige tu ciudad" class="<?php echo esc_attr( $qin ); ?>">
+				<datalist id="bx-ciudades"></datalist>
+			</label>
+			<label class="text-sm font-semibold text-brand-blue">Peso (lb)
+				<input name="weight" inputmode="decimal" required placeholder="Ej: 5" class="<?php echo esc_attr( $qin ); ?>">
+			</label>
+			<fieldset class="text-sm font-semibold text-brand-blue">
+				<legend>Medidas en pulgadas (opcional)</legend>
+				<div class="grid grid-cols-3 gap-3">
+					<input name="dim_l" inputmode="decimal" aria-label="Largo en pulgadas" placeholder="Largo" class="<?php echo esc_attr( $qin ); ?>">
+					<input name="dim_w" inputmode="decimal" aria-label="Ancho en pulgadas" placeholder="Ancho" class="<?php echo esc_attr( $qin ); ?>">
+					<input name="dim_h" inputmode="decimal" aria-label="Alto en pulgadas" placeholder="Alto" class="<?php echo esc_attr( $qin ); ?>">
+				</div>
+			</fieldset>
+			<label class="text-sm font-semibold text-brand-blue"><span>Valor declarado</span> <span>(<?php echo esc_html( $cur ); ?>)</span>
+				<input name="value" inputmode="decimal" placeholder="Ej: 150" class="<?php echo esc_attr( $qin ); ?>">
+			</label>
+		</div>
+		<input type="text" name="bx_website" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px] h-0 w-0">
+		<p data-q-error hidden role="alert" class="mt-5 rounded-lg bg-red-50 px-4 py-3 text-sm font-medium text-red-700"></p>
+		<button type="submit" data-q-btn class="<?php echo esc_attr( bx_btn_classes( 'blue', 'mt-6' ) ); ?>"><span data-q-label>Calcular precio</span></button>
+	</form>
+	<div data-q-result hidden aria-live="polite" class="mt-8">
+		<div data-q-cards class="grid gap-5 md:grid-cols-2"></div>
+		<p class="mt-4 text-xs text-brand-blue/60"><?php echo esc_html( bx_text( 'quote_note' ) ); ?></p>
+		<div class="mt-5 flex flex-wrap gap-3">
+			<a data-q-casillero href="https://clientes.boxexpress.com/" target="_blank" rel="noopener noreferrer" class="<?php echo esc_attr( bx_btn_classes( 'blue' ) ); ?>">Crear casillero</a>
+			<a data-q-wa href="#" target="_blank" rel="noopener noreferrer" class="<?php echo esc_attr( bx_btn_classes( 'gold' ) ); ?>">Continuar por WhatsApp ↗</a>
+		</div>
+	</div>
+</section>
+<?php endif; ?>
 <section class="mx-auto max-w-6xl px-6 pb-20">
+	<?php if ( $quoter ) : ?><h2 class="mb-5 text-xl font-semibold text-brand-blue">¿Otro destino o servicio?</h2><?php endif; ?>
 	<div class="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
 		<form data-bx-quote class="rounded-2xl border border-white/60 bg-white/60 p-7 shadow-[0_20px_60px_rgba(1,22,137,0.08)] backdrop-blur-xl sm:p-9">
 			<div class="grid gap-5 sm:grid-cols-2">
